@@ -4,9 +4,9 @@
     "methodVersion": 2,
     "notice": "Classificação manual por IA, a partir de manchetes. A atualização diária automática ainda não está ligada."
   },
-  "index": 70,
-  "baseIndex": 70,
-  "secondsToMidnight": 270,
+  "index": 76,
+  "baseIndex": 72,
+  "secondsToMidnight": 220,
   "deadline": {
     "fromMonths": 3,
     "toMonths": 12
@@ -16,21 +16,21 @@
     "toPercent": 65
   },
   "confidence": "média",
-  "deltaSeconds7d": 11,
-  "updatedAt": "2026-11-12T04:59:07.035Z",
+  "deltaSeconds7d": 52,
+  "updatedAt": "2026-11-20T05:59:31.772Z",
   "gauges": [
     {
       "id": "financing",
       "name": "Crédito e alavancagem",
       "weight": 0.25,
-      "score": 86,
-      "weeklyDelta": 7
+      "score": 89,
+      "weeklyDelta": 3
     },
     {
       "id": "valuations",
       "name": "Valuations e concentração",
       "weight": 0.17,
-      "score": 85,
+      "score": 90,
       "weeklyDelta": 5
     },
     {
@@ -38,28 +38,28 @@
       "name": "Investimento contra receita",
       "weight": 0.18,
       "score": 72,
-      "weeklyDelta": 2
+      "weeklyDelta": 0
     },
     {
       "id": "sentiment",
       "name": "Euforia e emissão de ações",
       "weight": 0.12,
-      "score": 67,
-      "weeklyDelta": 3
+      "score": 69,
+      "weeklyDelta": 2
     },
     {
       "id": "demand",
       "name": "Demanda real e adoção",
       "weight": 0.12,
-      "score": 31,
-      "weeklyDelta": -2
+      "score": 32,
+      "weeklyDelta": 1
     },
     {
       "id": "macro",
       "name": "Gatilhos: juros, liquidez e regulação",
       "weight": 0.12,
-      "score": 60,
-      "weeklyDelta": 3
+      "score": 64,
+      "weeklyDelta": 4
     },
     {
       "id": "technology",
@@ -71,22 +71,22 @@
   ],
   "priceSignal": {
     "label": "Nasdaq Composite",
-    "asOf": "2026-11-11",
-    "lastValue": 25466.2,
+    "asOf": "2026-11-19",
+    "lastValue": 23879.2,
     "peakValue": 27599.9,
     "peakDate": "2026-10-06",
-    "tradingDaysSincePeak": 26,
-    "drawdownPercent": 7.7,
+    "tradingDaysSincePeak": 32,
+    "drawdownPercent": 13.5,
     "phase": {
-      "id": "tension",
-      "label": "Tensão"
+      "id": "correction",
+      "label": "Correção"
     },
-    "progress": 0,
-    "baseIndex": 70.0195744570722,
-    "adjustedIndex": 70.0195744570722,
+    "progress": 0.116,
+    "baseIndex": 72.28882352301416,
+    "adjustedIndex": 75.50405895905057,
     "baseRates": {
       "from": "1971-02-05",
-      "to": "2026-11-11",
+      "to": "2026-11-19",
       "events": 39,
       "reached20": 18,
       "reached30": 10,
@@ -99,9 +99,9 @@
     }
   },
   "weeklySummary": {
-    "headline": "Escândalo na Nvidia e IPO gigante da Anthropic puxam o risco: relógio avança 11 s",
-    "text": "A Nvidia caiu mais de 8% após o pregão de quarta (11/11) com o conselho avaliando o futuro do CEO Jensen Huang. A Anthropic fixou faixa de US$ 70 a US$ 78 por ação, estreia em 19/11 e avaliação que pode passar de US$ 1,5 tri.\n\nA CoreWeave subiu 24% com balanço forte, mas seus títulos rendem mais de 16% e ela prepara dívida lastreada em chips; o SoftBank teve prejuízo de US$ 7 bi. Financiamento (+7), valuations (+5) e euforia (+3) mais subiram; só a demanda recuou (−2).",
-    "asOf": "2026-11-12T04:59:06.250Z"
+    "headline": "IPO recorde da Anthropic coincide com queda das bolsas, e o relógio avança 52 s",
+    "text": "A Anthropic levantou mais de US$ 81 bi, a maior oferta da história, e as ações dos EUA caíram mais de 2% no dia da estreia (19/11). A SoftBank despencou 16% na Ásia, e o Nasdaq está 13,5% abaixo da máxima de 6 de outubro.\n\nA Nvidia perdeu US$ 669 bi em seis pregões após a saída de Jensen Huang, e as atas do Fed indicam mais altas de juros. TSMC e Samsung pausaram envios de chips à China. Valuations (+5), gatilhos (+4) e crédito (+3) mais subiram.",
+    "asOf": "2026-11-20T05:59:28.992Z"
   },
   "history": [
     {
@@ -546,7 +546,39 @@
     },
     {
       "date": "2026-11-12",
+      "index": 69.8
+    },
+    {
+      "date": "2026-11-13",
       "index": 70
+    },
+    {
+      "date": "2026-11-14",
+      "index": 69.7
+    },
+    {
+      "date": "2026-11-15",
+      "index": 70.7
+    },
+    {
+      "date": "2026-11-16",
+      "index": 71.4
+    },
+    {
+      "date": "2026-11-17",
+      "index": 70.7
+    },
+    {
+      "date": "2026-11-18",
+      "index": 72.9
+    },
+    {
+      "date": "2026-11-19",
+      "index": 75
+    },
+    {
+      "date": "2026-11-20",
+      "index": 75.5
     }
   ]
 }
