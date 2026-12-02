@@ -2,6 +2,1910 @@
   "version": 1,
   "articles": [
     {
+      "id": "96c68ef4c834",
+      "url": "https://www.cnbc.com/2026/12/01/cerebras-stock-nvidia-partnership.html",
+      "source": "CNBC (tecnologia)",
+      "publishedAt": "2026-12-01T23:53:46.000Z",
+      "title": "Cerebras stock soars 17% on Nvidia AI inference partnership",
+      "classifiedAt": "2026-12-02T00:18:05.989Z",
+      "relevant": false
+    },
+    {
+      "id": "3a9ecf50fb9f",
+      "url": "https://www.nytimes.com/2026/12/01/us/politics/congress-jensen-huang-hearings.html",
+      "source": "The New York Times (tecnologia)",
+      "publishedAt": "2026-12-01T23:23:26.000Z",
+      "title": "Nvidia’s Jensen Huang Tells Congress He Doesn’t Think He Revealed Secrets During Affair",
+      "classifiedAt": "2026-12-02T00:18:05.989Z",
+      "relevant": false
+    },
+    {
+      "id": "dbe6c70ec9b1",
+      "url": "https://www.cnbc.com/2026/12/01/baaja-permitting-bill-house-vote-trump.html",
+      "source": "CNBC (tecnologia)",
+      "publishedAt": "2026-12-01T23:04:20.000Z",
+      "title": "House passes BAAJA permitting bill sought by energy, tech sectors",
+      "classifiedAt": "2026-12-02T00:18:05.989Z",
+      "relevant": true,
+      "gaugeId": "macro",
+      "direction": "farther",
+      "magnitude": 2,
+      "confidence": 0.6,
+      "evidence": "dado",
+      "titlePt": "Câmara aprova o projeto de licenciamento BAAJA, defendido pelos setores de energia e tecnologia",
+      "summaryPt": "O projeto, já aprovado no Senado, reduz entraves à infraestrutura de energia ligada à IA.",
+      "rationale": "Menos entraves regulatórios para data centers e energia."
+    },
+    {
+      "id": "2cf753219b63",
+      "url": "https://www.nytimes.com/2026/12/01/business/economy/lutnick-nvidia-testify.html",
+      "source": "The New York Times (economia)",
+      "publishedAt": "2026-12-01T23:00:15.000Z",
+      "title": "Senator Says Lutnick Refusing to Testify On Chip Exports",
+      "classifiedAt": "2026-12-02T00:18:05.989Z",
+      "relevant": false
+    },
+    {
+      "id": "15fccb5b1565",
+      "url": "https://www.theverge.com/policy/1048405/bipartisan-infrastructure-bill-baaja-passes-energy-data-centers",
+      "source": "The Verge",
+      "publishedAt": "2026-12-01T22:59:01.000Z",
+      "title": "Congress passed a giant infrastructure bill",
+      "classifiedAt": "2026-12-02T00:18:05.989Z",
+      "relevant": false
+    },
+    {
+      "id": "57e2c86606a5",
+      "url": "https://www.theverge.com/policy/1048479/nvidia-ceo-jensen-huang-capitol-hill",
+      "source": "The Verge",
+      "publishedAt": "2026-12-01T22:53:54.000Z",
+      "title": "Jensen Huang’s congressional gauntlet is just getting started",
+      "classifiedAt": "2026-12-02T00:18:05.989Z",
+      "relevant": false
+    },
+    {
+      "id": "f885a1a81082",
+      "url": "https://www.nytimes.com/video/business/100000011316084/how-nvidias-ai-chips-were-smuggled-into-china.html",
+      "source": "The New York Times (economia)",
+      "publishedAt": "2026-12-01T22:38:43.000Z",
+      "title": "How Nvidia’s A.I. Chips Were Smuggled Into China",
+      "classifiedAt": "2026-12-02T00:18:05.989Z",
+      "relevant": false
+    },
+    {
+      "id": "ca6e514a6e2c",
+      "url": "https://www.cnbc.com/2026/12/01/lutnick-senate-testimony-nvidia-huang.html",
+      "source": "CNBC (tecnologia)",
+      "publishedAt": "2026-12-01T22:36:10.000Z",
+      "title": "GOP Sen. says he’d subpoena Lutnick if he refuses to testify on Nvidia",
+      "classifiedAt": "2026-12-02T00:18:05.989Z",
+      "relevant": false
+    },
+    {
+      "id": "ec929b597656",
+      "url": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
+      "source": "The Verge",
+      "publishedAt": "2026-12-01T22:15:33.000Z",
+      "title": "Google will allow you to opt out of AI training without losing your search history",
+      "classifiedAt": "2026-12-02T00:18:05.989Z",
+      "relevant": false
+    },
+    {
+      "id": "27395512c32d",
+      "url": "https://www.ft.com/content/cb0ed23a-d9df-4e8e-af60-bab004c0f4cc?syn-25a6b1a6=1",
+      "source": "Financial Times (tecnologia)",
+      "publishedAt": "2026-12-01T22:13:28.000Z",
+      "title": "OpenAI’s frontier models take ‘major step’ in cyber capability, UK watchdog says",
+      "classifiedAt": "2026-12-02T00:18:05.989Z",
+      "relevant": false
+    },
+    {
+      "id": "b5c9a7addccd",
+      "url": "https://www.ft.com/content/de7565ef-fda3-454b-9ca0-894ae2c43bda?syn-25a6b1a6=1",
+      "source": "Financial Times (tecnologia)",
+      "publishedAt": "2026-12-01T22:06:28.000Z",
+      "title": "BlackRock turns bullish on US stocks following tech sell-off",
+      "classifiedAt": "2026-12-02T00:18:05.989Z",
+      "relevant": false
+    },
+    {
+      "id": "6b72a86d1187",
+      "url": "https://www.marketwatch.com/story/jensen-huang-tells-lawmakers-nvidia-didnt-believe-it-was-selling-chips-that-would-go-to-china-and-he-says-the-government-didnt-warn-him-about-potential-spy-04d7e375?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "publishedAt": "2026-12-01T22:03:00.000Z",
+      "title": "Jensen Huang tells lawmakers Nvidia didn’t believe its restricted chips would go to China",
+      "classifiedAt": "2026-12-02T00:18:05.989Z",
+      "relevant": false
+    },
+    {
+      "id": "ae353f610d64",
+      "url": "https://www.marketwatch.com/story/shares-of-neocloud-companies-are-soaring-amid-promising-news-in-the-ai-infrastructure-space-8d875e21?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "publishedAt": "2026-12-01T21:58:00.000Z",
+      "title": "Shares of neocloud companies are soaring amid promising news in the AI infrastructure space",
+      "classifiedAt": "2026-12-02T00:18:05.989Z",
+      "relevant": false
+    },
+    {
+      "id": "ea5d154b8fc1",
+      "url": "https://www.marketwatch.com/story/cerebrass-stock-soars-toward-best-day-ever-following-nvidia-partnership-96e0d121?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "publishedAt": "2026-12-01T21:44:00.000Z",
+      "title": "Cerebras’s stock posts big gains following Nvidia partnership",
+      "classifiedAt": "2026-12-02T00:18:05.989Z",
+      "relevant": false
+    },
+    {
+      "id": "bfb3b1baeccb",
+      "url": "https://www.cnbc.com/2026/12/01/okta-okta-earnings-q3-2027-.html",
+      "source": "CNBC (tecnologia)",
+      "publishedAt": "2026-12-01T21:33:05.000Z",
+      "title": "Okta sinks 8% as Q3 earnings beat but guidance comes in light",
+      "classifiedAt": "2026-12-02T00:18:05.989Z",
+      "relevant": false
+    },
+    {
+      "id": "9243b7c2dcaa",
+      "url": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year",
+      "source": "TechCrunch (IA)",
+      "publishedAt": "2026-12-01T21:31:12.000Z",
+      "title": "SpaceX is planning to launch $19 billion of chips into space every year",
+      "classifiedAt": "2026-12-02T00:18:05.989Z",
+      "relevant": true,
+      "gaugeId": "capex",
+      "direction": "closer",
+      "magnitude": 1,
+      "confidence": 0.45,
+      "evidence": "reportagem",
+      "titlePt": "SpaceX planeja lançar US$ 19 bi em chips ao espaço por ano",
+      "summaryPt": "SpaceX e Nvidia revelaram a configuração dos chips da futura constelação Starmind.",
+      "rationale": "Compromisso de investimento grande em infraestrutura sem receita comprovada."
+    },
+    {
+      "id": "94a93f551a86",
+      "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder",
+      "source": "TechCrunch (IA)",
+      "publishedAt": "2026-12-01T21:21:29.000Z",
+      "title": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
+      "classifiedAt": "2026-12-02T00:18:05.989Z",
+      "relevant": false
+    },
+    {
+      "id": "5a6d3676b4c6",
+      "url": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News (economia)",
+      "publishedAt": "2026-12-01T21:10:26.000Z",
+      "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
+      "classifiedAt": "2026-12-02T00:18:05.989Z",
+      "relevant": false
+    },
+    {
+      "id": "5e53e110c596",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped",
+      "source": "The Verge",
+      "publishedAt": "2026-12-01T21:07:43.000Z",
+      "title": "Anthropic seemed poised to end privacy — then its research dropped",
+      "classifiedAt": "2026-12-02T00:18:05.989Z",
+      "relevant": false
+    },
+    {
+      "id": "9504de5d2f51",
+      "url": "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report",
+      "source": "The Verge",
+      "publishedAt": "2026-12-01T20:45:10.000Z",
+      "title": "Google reportedly plans to ‘fundamentally shift’ Search with AI",
+      "classifiedAt": "2026-12-02T00:18:05.989Z",
+      "relevant": false
+    },
+    {
+      "id": "72b12d5a9fa4",
+      "url": "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations",
+      "source": "TechCrunch (IA)",
+      "publishedAt": "2026-12-01T20:16:23.000Z",
+      "title": "SpaceX wants to power Starmind data center by skirting major source air pollution regulations",
+      "classifiedAt": "2026-12-02T00:18:05.989Z",
+      "relevant": false
+    },
+    {
+      "id": "c03e2bf59033",
+      "url": "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale",
+      "source": "TechCrunch (IA)",
+      "publishedAt": "2026-12-01T20:11:18.000Z",
+      "title": "Meta’s Muse Charm is officially on sale",
+      "classifiedAt": "2026-12-02T00:18:05.989Z",
+      "relevant": false
+    },
+    {
+      "id": "a3950b5a36f7",
+      "url": "https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-congress-china-testimony.html",
+      "source": "CNBC (tecnologia)",
+      "publishedAt": "2026-12-01T19:51:17.000Z",
+      "title": "Nvidia’s Jensen Huang says he didn’t believe Alice Huang was a Chinese spy",
+      "classifiedAt": "2026-12-02T00:18:05.989Z",
+      "relevant": false
+    },
+    {
+      "id": "e40c4e5ec2e1",
+      "url": "https://www.bbc.co.uk/news/articles/cqpv9dyxm4e3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News (tecnologia)",
+      "publishedAt": "2026-12-01T19:35:47.000Z",
+      "title": "Canada warns some public websites may go offline after AI cyber threats",
+      "classifiedAt": "2026-12-02T00:18:05.989Z",
+      "relevant": false
+    },
+    {
+      "id": "ca2df7390f42",
+      "url": "https://redir.folha.com.br/redir/online/tec/rss091/*https://c-level.folha.uol.com.br/ia/2026/12/investidores-questionam-avaliacao-e-capacidade-de-captacao-da-openai.shtml",
+      "source": "Folha de S.Paulo (tecnologia)",
+      "publishedAt": "2026-12-01T19:22:00.000Z",
+      "title": "Investidores questionam avaliação e capacidade de captação da OpenAI",
+      "classifiedAt": "2026-12-02T00:18:05.989Z",
+      "relevant": false
+    },
+    {
+      "id": "cdef79e1a209",
+      "url": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means",
+      "source": "Ars Technica",
+      "publishedAt": "2026-12-01T19:17:08.000Z",
+      "title": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
+      "classifiedAt": "2026-12-02T00:18:05.989Z",
+      "relevant": false
+    },
+    {
+      "id": "b167b96a1370",
+      "url": "https://www.cnbc.com/2026/12/01/meta-muse-charm-ai-agent-hardware.html",
+      "source": "CNBC (tecnologia)",
+      "publishedAt": "2026-12-01T19:11:39.000Z",
+      "title": "Meta’s Muse Charm will cost $299 as company tests whether consumers want AI hardware",
+      "classifiedAt": "2026-12-02T00:18:05.989Z",
+      "relevant": false
+    },
+    {
+      "id": "54892e833f25",
+      "url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find",
+      "source": "TechCrunch (IA)",
+      "publishedAt": "2026-12-01T18:59:25.000Z",
+      "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
+      "classifiedAt": "2026-12-02T00:18:05.989Z",
+      "relevant": false
+    },
+    {
+      "id": "2c7a4a749f17",
+      "url": "https://arstechnica.com/tech-policy/2026/12/jensen-huang-doesnt-think-he-gave-secret-info-to-chinese-spy-he-tells-congress",
+      "source": "Ars Technica",
+      "publishedAt": "2026-12-01T18:40:54.000Z",
+      "title": "Jensen Huang: \"I do not believe that I ever provided\" secret info to Alice Huang",
+      "classifiedAt": "2026-12-02T00:18:05.989Z",
+      "relevant": false
+    },
+    {
+      "id": "44b8edaf04ec",
+      "url": "https://www.cnbc.com/2026/12/01/spacex-coreweave-ai-financing.html",
+      "source": "CNBC (tecnologia)",
+      "publishedAt": "2026-12-01T18:37:32.000Z",
+      "title": "SpaceX, CoreWeave tap structured deals as AI financing shifts beyond bonds",
+      "classifiedAt": "2026-12-02T00:18:05.989Z",
+      "relevant": true,
+      "gaugeId": "financing",
+      "direction": "closer",
+      "magnitude": 2,
+      "confidence": 0.6,
+      "evidence": "reportagem",
+      "titlePt": "SpaceX e CoreWeave recorrem a estruturas especiais à medida que o financiamento da IA vai além dos títulos",
+      "summaryPt": "As empresas usam veículos de propósito específico e empréstimos lastreados em chips.",
+      "rationale": "Estruturas fora do balanço e dívida lastreada em ativos voláteis são traço de ciclo tardio."
+    },
+    {
+      "id": "f503cd643d3e",
+      "url": "https://www.nytimes.com/2026/12/01/business/nvidia-china-ai-chips.html",
+      "source": "The New York Times (tecnologia)",
+      "publishedAt": "2026-12-01T18:36:37.000Z",
+      "title": "Restricted Nvidia Chips Found at Firms in China Linked to Alice Huang",
+      "classifiedAt": "2026-12-02T00:18:05.989Z",
+      "relevant": false
+    },
+    {
+      "id": "6adb2852acd3",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/01/the-guardian-view-on-superintelligence-is-ai-becoming-too-big-to-slow-down",
+      "source": "The Guardian (IA)",
+      "publishedAt": "2026-12-01T18:32:33.000Z",
+      "title": "The Guardian view on superintelligence: is AI becoming too big to slow down? | Editorial",
+      "classifiedAt": "2026-12-02T00:18:05.989Z",
+      "relevant": false
+    },
+    {
+      "id": "704ca5cc5297",
+      "url": "https://redir.folha.com.br/redir/online/tec/rss091/*https://c-level.folha.uol.com.br/ia/2026/12/nvidia-anuncia-supercomputador-para-data-centers-no-espaco.shtml",
+      "source": "Folha de S.Paulo (tecnologia)",
+      "publishedAt": "2026-12-01T18:29:00.000Z",
+      "title": "Nvidia anuncia supercomputador para data centers no espaço",
+      "classifiedAt": "2026-12-02T00:18:05.989Z",
+      "relevant": false
+    },
+    {
+      "id": "02e8d8dcb2d3",
+      "url": "https://www.theguardian.com/technology/2026/dec/01/openai-frontier-model-cracks-uk-most-sophisticated-cyber-test-five-hours",
+      "source": "The Guardian (IA)",
+      "publishedAt": "2026-12-01T18:07:21.000Z",
+      "title": "OpenAI frontier model cracks UK’s most sophisticated cyber-test in five hours",
+      "classifiedAt": "2026-12-02T00:18:05.989Z",
+      "relevant": false
+    },
+    {
+      "id": "9e2be1fcbfa5",
+      "url": "https://www.ft.com/content/937845f1-0ed8-4ab7-a493-3b91de3141b4?syn-25a6b1a6=1",
+      "source": "Financial Times (tecnologia)",
+      "publishedAt": "2026-12-01T18:04:16.000Z",
+      "title": "The ‘intelligence explosion’ must be contained",
+      "classifiedAt": "2026-12-02T00:18:05.989Z",
+      "relevant": false
+    },
+    {
+      "id": "b0a3e1f72ff9",
+      "url": "https://www.ft.com/content/ffbc7a2b-c91e-4c79-b33c-f5593ea294f9?syn-25a6b1a6=1",
+      "source": "Financial Times (tecnologia)",
+      "publishedAt": "2026-12-01T17:46:17.000Z",
+      "title": "Jensen Huang is back. But for how long?",
+      "classifiedAt": "2026-12-02T00:18:05.989Z",
+      "relevant": false
+    },
+    {
+      "id": "c43ecd6c5d80",
+      "url": "https://www.cnbc.com/2026/12/01/aws-ergo-open-weight-ai-model.html",
+      "source": "CNBC (tecnologia)",
+      "publishedAt": "2026-12-01T17:45:01.000Z",
+      "title": "Amazon releases open-weight AI model as potential China crackdown looms",
+      "classifiedAt": "2026-12-02T00:18:05.989Z",
+      "relevant": false
+    },
+    {
+      "id": "bb5e70027525",
+      "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust",
+      "source": "TechCrunch (IA)",
+      "publishedAt": "2026-12-01T17:45:00.000Z",
+      "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
+      "classifiedAt": "2026-12-02T00:18:05.989Z",
+      "relevant": false
+    },
+    {
+      "id": "7ff263fcc719",
+      "url": "https://www.ft.com/content/b13343d9-0394-4a01-b904-4ac3cb0236a7?syn-25a6b1a6=1",
+      "source": "Financial Times (tecnologia)",
+      "publishedAt": "2026-12-01T17:20:27.000Z",
+      "title": "Huang says he did not give sensitive information to suspected Chinese spy",
+      "classifiedAt": "2026-12-02T00:18:05.989Z",
+      "relevant": false
+    },
+    {
+      "id": "bd69e9bbff28",
+      "url": "https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court",
+      "source": "TechCrunch (IA)",
+      "publishedAt": "2026-12-01T17:15:52.000Z",
+      "title": "US judge admonishes lawyer who ‘almost entirely depended’ on real-time AI use in court",
+      "classifiedAt": "2026-12-02T00:18:05.989Z",
+      "relevant": false
+    },
+    {
+      "id": "39c1487b34cc",
+      "url": "https://www.nytimes.com/2026/12/01/science/ai-encryption-anthorpic-crack-code.html",
+      "source": "The New York Times (tecnologia)",
+      "publishedAt": "2026-12-01T16:47:02.000Z",
+      "title": "A.I. Hasn’t Cracked Encryption Yet. But It’s Getting Closer.",
+      "classifiedAt": "2026-12-02T00:18:05.989Z",
+      "relevant": false
+    },
+    {
+      "id": "507d53730fec",
+      "url": "https://www.theguardian.com/technology/2026/dec/01/jensen-huang-house-questioning-over-chinese-spy-affair",
+      "source": "The Guardian (economia)",
+      "publishedAt": "2026-12-01T16:46:08.000Z",
+      "title": "House leaders question Jensen Huang over affair with alleged Chinese spy",
+      "classifiedAt": "2026-12-02T00:18:05.989Z",
+      "relevant": false
+    },
+    {
+      "id": "1a5036703b9c",
+      "url": "https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up",
+      "source": "TechCrunch (IA)",
+      "publishedAt": "2026-12-01T16:01:24.000Z",
+      "title": "Google expands its tools for publishers as search traffic dries up",
+      "classifiedAt": "2026-12-02T00:18:05.989Z",
+      "relevant": false
+    },
+    {
+      "id": "97a5f89d8b47",
+      "url": "https://www.ft.com/content/2c0f5414-4a08-4a33-90c2-49c694931f2a?syn-25a6b1a6=1",
+      "source": "Financial Times (tecnologia)",
+      "publishedAt": "2026-12-01T15:39:27.000Z",
+      "title": "The three crucial questions facing Jensen Huang on Capitol Hill",
+      "classifiedAt": "2026-12-02T00:18:05.989Z",
+      "relevant": false
+    },
+    {
+      "id": "ff1a5d92515c",
+      "url": "https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html",
+      "source": "CNBC (tecnologia)",
+      "publishedAt": "2026-12-01T15:37:08.000Z",
+      "title": "China restricts exports of humanoid robots — and underlying tech",
+      "classifiedAt": "2026-12-02T00:18:05.989Z",
+      "relevant": false
+    },
+    {
+      "id": "f58f547a792f",
+      "url": "https://redir.folha.com.br/redir/online/tec/rss091/*https://c-level.folha.uol.com.br/ia/2026/12/anthropic-descobre-metodo-teorico-para-resolver-calculos-complexos-usados-em-criptografia.shtml",
+      "source": "Folha de S.Paulo (tecnologia)",
+      "publishedAt": "2026-12-01T15:19:00.000Z",
+      "title": "Anthropic descobre método teórico para resolver cálculos complexos usados em criptografia",
+      "classifiedAt": "2026-12-02T00:18:05.989Z",
+      "relevant": false
+    },
+    {
+      "id": "88f88b2961c6",
+      "url": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations",
+      "source": "TechCrunch (IA)",
+      "publishedAt": "2026-12-01T15:10:22.000Z",
+      "title": "Huang defends China chip strategy, denies national security violations",
+      "classifiedAt": "2026-12-02T00:18:05.989Z",
+      "relevant": false
+    },
+    {
+      "id": "b65fd7b2b461",
+      "url": "https://www.cnbc.com/2026/11/30/jensen-huang-nvidia-congress.html",
+      "source": "CNBC (tecnologia)",
+      "publishedAt": "2026-12-01T15:09:25.000Z",
+      "title": "Democrats slam House intelligence panel leadership's exclusion from Huang interview",
+      "classifiedAt": "2026-12-02T00:18:05.989Z",
+      "relevant": false
+    },
+    {
+      "id": "3dfd07006514",
+      "url": "https://www.ft.com/content/017810de-fc54-4459-8bbe-0d81fcd5ffd5?syn-25a6b1a6=1",
+      "source": "Financial Times (tecnologia)",
+      "publishedAt": "2026-12-01T15:05:44.000Z",
+      "title": "How Burnham learnt to start worrying about AI",
+      "classifiedAt": "2026-12-02T00:18:05.989Z",
+      "relevant": false
+    },
+    {
+      "id": "d54f9a68932c",
+      "url": "https://www.theguardian.com/global/2026/nov/30/nvidia-jensen-huang-congressional-scrutiny-ai-breakthroughs",
+      "source": "The Guardian (IA)",
+      "publishedAt": "2026-12-01T14:52:12.000Z",
+      "title": "Jensen Huang faces congressional scrutiny as AI breakthroughs raise new concerns",
+      "classifiedAt": "2026-12-02T00:18:05.989Z",
+      "relevant": false
+    },
+    {
+      "id": "d4816572f75e",
+      "url": "https://redir.folha.com.br/redir/online/tec/rss091/*https://c-level.folha.uol.com.br/ia/2026/12/anthropic-avanca-em-pesquisa-sobre-criptografia-mas-nao-ameaca-seguranca-de-dados.shtml",
+      "source": "Folha de S.Paulo (tecnologia)",
+      "publishedAt": "2026-12-01T14:51:00.000Z",
+      "title": "Anthropic avança em pesquisa sobre criptografia, mas não ameaça segurança de dados",
+      "classifiedAt": "2026-12-02T00:18:05.989Z",
+      "relevant": false
+    },
+    {
+      "id": "f55ed90e88b9",
+      "url": "https://www.cnbc.com/2026/12/01/anthropic-ai-math-security-shortcut.html",
+      "source": "CNBC (tecnologia)",
+      "publishedAt": "2026-12-01T14:32:54.000Z",
+      "title": "Anthropic says cryptography standards are vulnerable, but it poses no immediate threat",
+      "classifiedAt": "2026-12-02T00:18:05.989Z",
+      "relevant": false
+    },
+    {
+      "id": "042396d3a254",
+      "url": "https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome",
+      "source": "TechCrunch (IA)",
+      "publishedAt": "2026-12-01T14:00:00.000Z",
+      "title": "FoodMarble raises $8.9M to use breath tests and AI to decode the gut microbiome",
+      "classifiedAt": "2026-12-02T00:18:05.989Z",
+      "relevant": false
+    },
+    {
+      "id": "57c73dda2d29",
+      "url": "https://www.cnbc.com/2026/12/01/nvidia-nemotron-4-open-models.html",
+      "source": "CNBC (tecnologia)",
+      "publishedAt": "2026-12-01T13:53:07.000Z",
+      "title": "Nvidia announces Nemotron 4 with open-model champion Huang back at the helm",
+      "classifiedAt": "2026-12-02T00:18:05.989Z",
+      "relevant": false
+    },
+    {
+      "id": "347eaab9bb10",
+      "url": "https://www.cnbc.com/2026/12/01/nvidia-kyber-galaxy-spacex-space.html",
+      "source": "CNBC (tecnologia)",
+      "publishedAt": "2026-12-01T13:12:22.000Z",
+      "title": "Nvidia develops GPU system for space that will launch next year with SpaceX",
+      "classifiedAt": "2026-12-02T00:18:05.989Z",
+      "relevant": false
+    },
+    {
+      "id": "fe4de4175847",
+      "url": "https://www.theguardian.com/commentisfree/video/2026/dec/01/behind-the-lines-in-britains-new-ai-datacentres-battle-video",
+      "source": "The Guardian (economia)",
+      "publishedAt": "2026-12-01T13:02:31.000Z",
+      "title": "Behind the lines in Britain's new AI datacentres battle – video",
+      "classifiedAt": "2026-12-02T00:18:05.989Z",
+      "relevant": false
+    },
+    {
+      "id": "966911e18fb8",
+      "url": "https://www.theguardian.com/film/2026/dec/01/david-fincher-ai-further-mis-adventures-of-cliff-booth",
+      "source": "The Guardian (IA)",
+      "publishedAt": "2026-12-01T13:00:00.000Z",
+      "title": "‘Why are people’s bowels in an uproar?’ David Fincher defends using AI in The Further Mis-Adventures of Cliff Booth",
+      "classifiedAt": "2026-12-02T00:18:05.989Z",
+      "relevant": false
+    },
+    {
+      "id": "c6a0d7109d82",
+      "url": "https://www.nytimes.com/2026/12/01/business/dealbook/anthropic-ai-government-guardrails.html",
+      "source": "The New York Times (economia)",
+      "publishedAt": "2026-12-01T12:48:38.000Z",
+      "title": "Why Wall St. Doesn’t Seem to Mind Calls to Slow A.I.",
+      "classifiedAt": "2026-12-02T00:18:05.989Z",
+      "relevant": false
+    },
+    {
+      "id": "452c85a4c947",
+      "url": "https://www.ft.com/content/3dc57e6d-04e6-4947-a431-d9cf505592e6?syn-25a6b1a6=1",
+      "source": "Financial Times (tecnologia)",
+      "publishedAt": "2026-12-01T12:38:55.000Z",
+      "title": "Trump and Huang can’t save each other",
+      "classifiedAt": "2026-12-02T00:18:05.989Z",
+      "relevant": false
+    },
+    {
+      "id": "8764e9e7b691",
+      "url": "https://www.cnbc.com/2026/12/01/investors-await-huangs-hearing-with-stock-futures-cautiously-higher.html",
+      "source": "CNBC (tecnologia)",
+      "publishedAt": "2026-12-01T12:22:21.000Z",
+      "title": "Investors await Huang's hearing with stock futures cautiously higher",
+      "classifiedAt": "2026-12-02T00:18:05.989Z",
+      "relevant": false
+    },
+    {
+      "id": "7bb5e4fe07b2",
+      "url": "https://redir.folha.com.br/redir/online/tec/rss091/*https://c-level.folha.uol.com.br/ia/2026/12/megaspeed-tem-us-13-bilhoes-em-contratos-de-equipamentos-de-ia.shtml",
+      "source": "Folha de S.Paulo (tecnologia)",
+      "publishedAt": "2026-12-01T11:57:00.000Z",
+      "title": "Megaspeed tem US$ 13 bilhões em contratos de equipamentos de IA",
+      "classifiedAt": "2026-12-02T00:18:05.989Z",
+      "relevant": false
+    },
+    {
+      "id": "ef6c68986b1e",
+      "url": "https://www.theguardian.com/us-news/2026/dec/01/rohit-chopra-consumers-chatbots-ai",
+      "source": "The Guardian (IA)",
+      "publishedAt": "2026-12-01T11:00:51.000Z",
+      "title": "California’s consumer czar Rohit Chopra is coming for the chatbots",
+      "classifiedAt": "2026-12-02T00:18:05.989Z",
+      "relevant": false
+    },
+    {
+      "id": "1e1be0b6fe0d",
+      "url": "https://www.bbc.co.uk/news/articles/cmlywr43871do?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News (economia)",
+      "publishedAt": "2026-12-01T10:22:28.000Z",
+      "title": "How Nvidia became a money-making machine worth trillions",
+      "classifiedAt": "2026-12-02T00:18:05.989Z",
+      "relevant": false
+    },
+    {
+      "id": "b4253bec739e",
+      "url": "https://www.nytimes.com/2026/12/01/technology/nvidia-huang-china-warning-signs.html",
+      "source": "The New York Times (tecnologia)",
+      "publishedAt": "2026-12-01T10:04:04.000Z",
+      "title": "Nvidia Ignored Warning Signs as Chinese Chip Smuggling Fears Rose",
+      "classifiedAt": "2026-12-02T00:18:05.989Z",
+      "relevant": false
+    },
+    {
+      "id": "0ceb84711d57",
+      "url": "https://www.cnbc.com/2026/11/30/trump-china-business-risks-nvidia.html",
+      "source": "CNBC (tecnologia)",
+      "publishedAt": "2026-12-01T09:32:00.000Z",
+      "title": "U.S. warns new Chinese rules pose 'heightened risks' for businesses",
+      "classifiedAt": "2026-12-02T00:18:05.989Z",
+      "relevant": true,
+      "gaugeId": "macro",
+      "direction": "closer",
+      "magnitude": 1,
+      "confidence": 0.45,
+      "evidence": "reportagem",
+      "titlePt": "EUA alertam que novas regras chinesas trazem 'riscos maiores' para empresas",
+      "summaryPt": "O alerta veio um dia antes do depoimento de Jensen Huang no Congresso.",
+      "rationale": "Tensão comercial entre EUA e China, efeito indireto."
+    },
+    {
+      "id": "0cc2de195dc9",
+      "url": "https://www.bbc.co.uk/news/articles/c6y80vl349zko?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News (economia)",
+      "publishedAt": "2026-12-01T08:40:34.000Z",
+      "title": "Anthropic says it has found theoretical weaknesses in encryption technology",
+      "classifiedAt": "2026-12-02T00:18:05.989Z",
+      "relevant": false
+    },
+    {
+      "id": "65d0deb88bc1",
+      "url": "https://www.ft.com/content/525a1f3d-6348-4b15-8f0f-d36919c108e7?syn-25a6b1a6=1",
+      "source": "Financial Times (tecnologia)",
+      "publishedAt": "2026-12-01T08:36:20.000Z",
+      "title": "Anthropic discovers theoretical way to solve complex maths used in encryption",
+      "classifiedAt": "2026-12-02T00:18:05.989Z",
+      "relevant": false
+    },
+    {
+      "id": "e9327b8cb153",
+      "url": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions",
+      "source": "TechCrunch (IA)",
+      "publishedAt": "2026-12-01T08:30:00.000Z",
+      "title": "India leads Soket’s $27M round after VCs balked at its AI model ambitions",
+      "classifiedAt": "2026-12-02T00:18:05.989Z",
+      "relevant": false
+    },
+    {
+      "id": "b374de6fe303",
+      "url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst",
+      "source": "TechCrunch (IA)",
+      "publishedAt": "2026-12-01T08:00:00.000Z",
+      "title": "AI rollup startup Aries Global lands $500M in nondilutive funding from General Catalyst",
+      "classifiedAt": "2026-12-02T00:18:05.989Z",
+      "relevant": false
+    },
+    {
+      "id": "199ce184199a",
+      "url": "https://www.ft.com/content/2775844a-b8ee-408f-86a4-48e642521202?syn-25a6b1a6=1",
+      "source": "Financial Times (tecnologia)",
+      "publishedAt": "2026-12-01T07:26:53.000Z",
+      "title": "How AI became the biggest threat to global finance",
+      "classifiedAt": "2026-12-02T00:18:05.989Z",
+      "relevant": false
+    },
+    {
+      "id": "56f21f75d0e8",
+      "url": "https://www.ft.com/content/15168183-adbc-4a6f-b661-c6ac4ff90e76",
+      "source": "Financial Times (tecnologia)",
+      "publishedAt": "2026-12-01T06:30:08.000Z",
+      "title": "FTAV’s further reading",
+      "classifiedAt": "2026-12-02T00:18:05.989Z",
+      "relevant": false
+    },
+    {
+      "id": "db8c86268ab0",
+      "url": "https://www.theguardian.com/technology/2026/dec/01/ai-experts-to-be-embedded-england-public-services",
+      "source": "The Guardian (IA)",
+      "publishedAt": "2026-12-01T06:00:15.000Z",
+      "title": "AI experts to be embedded around England to link up public services",
+      "classifiedAt": "2026-12-02T00:18:05.989Z",
+      "relevant": false
+    },
+    {
+      "id": "4fb030aa537e",
+      "url": "https://www.cnbc.com/2026/12/01/xpeng-turing-ai-chip-sales.html",
+      "source": "CNBC (tecnologia)",
+      "publishedAt": "2026-12-01T06:00:01.000Z",
+      "title": "Xpeng says its own chip now powers every car it sells — and eyes sales to rival robot, EV makers",
+      "classifiedAt": "2026-12-02T00:18:05.989Z",
+      "relevant": false
+    },
+    {
+      "id": "15f537f2dcb7",
+      "url": "https://www.ft.com/content/18f6e7ee-f81c-4373-849f-4edbcf2eab18?syn-25a6b1a6=1",
+      "source": "Financial Times (tecnologia)",
+      "publishedAt": "2026-12-01T05:00:38.000Z",
+      "title": "OpenAI’s high-stakes fundraising",
+      "classifiedAt": "2026-12-02T00:18:05.989Z",
+      "relevant": false
+    },
+    {
+      "id": "dd2021315687",
+      "url": "https://www.ft.com/content/88753f9b-75e1-4c0f-8950-257f9863c194?syn-25a6b1a6=1",
+      "source": "Financial Times (tecnologia)",
+      "publishedAt": "2026-12-01T05:00:28.000Z",
+      "title": "World’s biggest miners suffer $500bn hit as AI boom fades",
+      "classifiedAt": "2026-12-02T00:18:05.989Z",
+      "relevant": true,
+      "gaugeId": "valuations",
+      "direction": "closer",
+      "magnitude": 2,
+      "confidence": 0.55,
+      "evidence": "dado",
+      "titlePt": "Maiores mineradoras do mundo perdem US$ 500 bi com o boom da IA perdendo força",
+      "summaryPt": "O índice MSCI de metais e mineração caiu mais de um quarto desde o pico de agosto.",
+      "rationale": "Desfazimento de apostas ligadas à IA em outros setores."
+    },
+    {
+      "id": "2d0ef700924a",
+      "url": "https://www.ft.com/content/e9f42273-94cd-42a0-a014-38db731aa9cc?syn-25a6b1a6=1",
+      "source": "Financial Times (tecnologia)",
+      "publishedAt": "2026-12-01T05:00:28.000Z",
+      "title": "Asian chip suppliers are more than just one big AI trade",
+      "classifiedAt": "2026-12-02T00:18:05.989Z",
+      "relevant": false
+    },
+    {
+      "id": "f976ad366bda",
+      "url": "https://www.ft.com/content/8426bab7-6a3a-474b-a900-e9cfc3a79b26?syn-25a6b1a6=1",
+      "source": "Financial Times (tecnologia)",
+      "publishedAt": "2026-12-01T05:00:22.000Z",
+      "title": "OpenAI investor doubts grow over valuation and cash needs",
+      "classifiedAt": "2026-12-02T00:18:05.989Z",
+      "relevant": true,
+      "gaugeId": "financing",
+      "direction": "closer",
+      "magnitude": 3,
+      "confidence": 0.7,
+      "evidence": "reportagem",
+      "titlePt": "Cresce a dúvida de investidores da OpenAI sobre avaliação e necessidade de caixa",
+      "summaryPt": "A dona do ChatGPT tem tido dificuldade para concluir uma rodada de captação, mesmo depois de reduzir o preço e a meta.",
+      "rationale": "Dificuldade de captação da maior empresa do setor é sinal direto de aperto de financiamento."
+    },
+    {
+      "id": "2b9bfd378d09",
+      "url": "https://www.ft.com/content/29cbb76b-4482-4515-913b-3f0fb090f20f?syn-25a6b1a6=1",
+      "source": "Financial Times (tecnologia)",
+      "publishedAt": "2026-12-01T05:00:22.000Z",
+      "title": "Nscale’s Chinese AI deals face scrutiny amid new US chip controls",
+      "classifiedAt": "2026-12-02T00:18:05.989Z",
+      "relevant": true,
+      "gaugeId": "macro",
+      "direction": "closer",
+      "magnitude": 1,
+      "confidence": 0.5,
+      "evidence": "reportagem",
+      "titlePt": "Negócios da Nscale com clientes chineses de IA ficam sob escrutínio com novos controles dos EUA",
+      "summaryPt": "Os contratos de locação da neocloud britânica com clientes chineses são maiores do que se sabia.",
+      "rationale": "Risco regulatório sobre receita de infraestrutura."
+    },
+    {
+      "id": "c44e1970b881",
+      "url": "https://www.ft.com/content/bf82d588-e242-433a-a6cd-bad504bd8eb8?syn-25a6b1a6=1",
+      "source": "Financial Times (tecnologia)",
+      "publishedAt": "2026-12-01T03:42:20.000Z",
+      "title": "AI boom boosts South Korea’s annual exports to $1tn for first time",
+      "classifiedAt": "2026-12-02T00:18:05.989Z",
+      "relevant": true,
+      "gaugeId": "demand",
+      "direction": "farther",
+      "magnitude": 2,
+      "confidence": 0.65,
+      "evidence": "dado",
+      "titlePt": "Boom da IA leva exportações anuais da Coreia do Sul a US$ 1 tri pela primeira vez",
+      "summaryPt": "A forte demanda por chips da Samsung e da SK Hynix pôs o país ao lado de EUA, China e Alemanha.",
+      "rationale": "Dado de comércio que confirma demanda firme por hardware de IA."
+    },
+    {
+      "id": "1cc2c03e6283",
+      "url": "https://www.theguardian.com/world/2026/dec/01/canada-public-websites-warning-after-detecting-ai-cyber-attack",
+      "source": "The Guardian (IA)",
+      "publishedAt": "2026-12-01T03:19:08.000Z",
+      "title": "Canada warns some public websites may go offline after detecting AI enabled cyber attack",
+      "classifiedAt": "2026-12-02T00:18:05.989Z",
+      "relevant": false
+    },
+    {
+      "id": "47e49e930627",
+      "url": "https://www.theguardian.com/news/audio/2026/dec/01/will-big-ai-regret-its-big-maga-bet-podcast",
+      "source": "The Guardian (IA)",
+      "publishedAt": "2026-12-01T03:00:11.000Z",
+      "title": "Will big AI regret its big Maga bet? – podcast",
+      "classifiedAt": "2026-12-02T00:18:05.989Z",
+      "relevant": false
+    },
+    {
+      "id": "da2fed584bf6",
+      "url": "https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-new-compliance-chief.html",
+      "source": "CNBC (tecnologia)",
+      "publishedAt": "2026-12-01T02:39:40.000Z",
+      "title": "Nvidia names new compliance chief role reporting to Jensen Huang",
+      "classifiedAt": "2026-12-02T00:18:05.989Z",
+      "relevant": false
+    },
+    {
+      "id": "75e83ce9e083",
+      "url": "https://www.ft.com/content/b7d51eaa-f297-4199-a68c-03ac1b1d112e?syn-25a6b1a6=1",
+      "source": "Financial Times (tecnologia)",
+      "publishedAt": "2026-12-01T01:19:41.000Z",
+      "title": "AI hacking is pushing up costs for companies, warns Bain Capital boss",
+      "classifiedAt": "2026-12-02T00:18:05.989Z",
+      "relevant": false
+    },
+    {
+      "id": "8ccbf7d91739",
+      "url": "https://www.theguardian.com/technology/2026/nov/30/anthropic-to-announce-it-has-cracked-encryption-designed-to-protect-against-quantum-computers",
+      "source": "The Guardian (IA)",
+      "publishedAt": "2026-12-01T00:00:21.000Z",
+      "title": "Anthropic says it has cracked form of advanced data protection encryption",
+      "classifiedAt": "2026-12-02T00:18:05.989Z",
+      "relevant": false
+    },
+    {
+      "id": "4516044c9bbc",
+      "url": "https://www.theguardian.com/technology/2026/nov/30/anthropic-encryption-algorithm-data-security-post-quantum-cryptography-claude-explainer",
+      "source": "The Guardian (IA)",
+      "publishedAt": "2026-11-30T23:48:14.000Z",
+      "title": "What is Anthropic’s encryption breakthrough and how will it affect data security?",
+      "classifiedAt": "2026-12-02T00:18:05.989Z",
+      "relevant": false
+    },
+    {
+      "id": "bcd6273904ce",
+      "url": "https://www.cnbc.com/2026/11/30/aws-quick-docs-sheets-slides-microsoft.html",
+      "source": "CNBC (tecnologia)",
+      "publishedAt": "2026-11-30T23:39:36.000Z",
+      "title": "Amazon unveils AI-powered word processor, spreadsheet apps to challenge Microsoft",
+      "classifiedAt": "2026-12-02T00:18:05.989Z",
+      "relevant": false
+    },
+    {
+      "id": "bde04c4ebb2b",
+      "url": "https://redir.folha.com.br/redir/online/tec/rss091/*https://c-level.folha.uol.com.br/ia/2026/11/israel-instalara-200-mil-chips-da-nvidia-em-data-centers-ate-2030.shtml",
+      "source": "Folha de S.Paulo (tecnologia)",
+      "publishedAt": "2026-11-30T23:20:00.000Z",
+      "title": "Israel instalará 200 mil chips da Nvidia em data centers até 2030",
+      "classifiedAt": "2026-12-02T00:18:05.989Z",
+      "relevant": true,
+      "gaugeId": "demand",
+      "direction": "farther",
+      "magnitude": 1,
+      "confidence": 0.5,
+      "evidence": "reportagem",
+      "titlePt": "Israel vai instalar 200 mil chips da Nvidia em data centers até 2030",
+      "summaryPt": "O plano é uma grande expansão da capacidade de computação do país.",
+      "rationale": "Nova demanda de governo por chips de IA."
+    },
+    {
+      "id": "8efd9d701e8a",
+      "url": "https://redir.folha.com.br/redir/online/tec/rss091/*https://c-level.folha.uol.com.br/ia/2026/11/premie-britanico-alerta-que-ia-pode-superar-capacidade-humana-de-controla-la-e-pede-acao-global.shtml",
+      "source": "Folha de S.Paulo (tecnologia)",
+      "publishedAt": "2026-11-30T23:05:00.000Z",
+      "title": "Premiê britânico alerta que IA pode superar capacidade humana de controlá-la e pede ação global",
+      "classifiedAt": "2026-12-02T00:18:05.989Z",
+      "relevant": false
+    },
+    {
+      "id": "b735f05eed6e",
+      "url": "https://redir.folha.com.br/redir/online/tec/rss091/*https://c-level.folha.uol.com.br/ia/2026/11/nvidia-anuncia-novas-medidas-de-conformidade-em-meio-a-pressao-do-congresso-dos-eua.shtml",
+      "source": "Folha de S.Paulo (tecnologia)",
+      "publishedAt": "2026-11-30T22:40:00.000Z",
+      "title": "Nvidia anuncia novas medidas de conformidade em meio a pressão do Congresso dos EUA",
+      "classifiedAt": "2026-12-02T00:18:05.989Z",
+      "relevant": false
+    },
+    {
+      "id": "d2139d06df79",
+      "url": "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos",
+      "source": "Ars Technica",
+      "publishedAt": "2026-11-30T22:19:21.000Z",
+      "title": "February's Steam Next Fest is canceled as Valve is swamped by AI slop",
+      "classifiedAt": "2026-12-02T00:18:05.989Z",
+      "relevant": false
+    },
+    {
+      "id": "27876bbcf1c8",
+      "url": "https://www.ft.com/content/b6501c1e-5296-4214-925a-55032304816a?syn-25a6b1a6=1",
+      "source": "Financial Times (tecnologia)",
+      "publishedAt": "2026-11-30T21:51:01.000Z",
+      "title": "US tech stocks rise at end of bruising month",
+      "classifiedAt": "2026-12-02T00:18:05.989Z",
+      "relevant": false
+    },
+    {
+      "id": "5e96a7c73730",
+      "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details",
+      "source": "TechCrunch (IA)",
+      "publishedAt": "2026-11-30T21:17:40.000Z",
+      "title": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
+      "classifiedAt": "2026-12-02T00:18:05.989Z",
+      "relevant": false
+    },
+    {
+      "id": "c4b2cdefe169",
+      "url": "https://www.cnbc.com/2026/11/30/anthropic-delays-ai-model-pretraining-january.html",
+      "source": "CNBC (tecnologia)",
+      "publishedAt": "2026-11-30T21:16:20.000Z",
+      "title": "Anthropic climbs above $100 for first time since debut as Amodei calls for AI curbs",
+      "classifiedAt": "2026-12-02T00:18:05.989Z",
+      "relevant": false
+    },
+    {
+      "id": "6c72931ffbd1",
+      "url": "https://www.theguardian.com/politics/video/2026/nov/30/uks-burnham-confirms-ai-enabled-hack-on-government-video",
+      "source": "The Guardian (IA)",
+      "publishedAt": "2026-11-30T20:42:21.000Z",
+      "title": "UK's Burnham confirms AI enabled hack on government - video",
+      "classifiedAt": "2026-12-02T00:18:05.989Z",
+      "relevant": false
+    },
+    {
+      "id": "75b8ecfe3cd0",
+      "url": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents",
+      "source": "Ars Technica",
+      "publishedAt": "2026-11-30T20:13:36.000Z",
+      "title": "Amazon takes another shot at productivity software, this time with AI agents",
+      "classifiedAt": "2026-12-02T00:18:05.989Z",
+      "relevant": false
+    },
+    {
+      "id": "c8cabeee555b",
+      "url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future",
+      "source": "TechCrunch (IA)",
+      "publishedAt": "2026-11-30T20:09:28.000Z",
+      "title": "OpenAI’s latest model cracked a historical mystery. That’s a warning for the future.",
+      "classifiedAt": "2026-12-02T00:18:05.989Z",
+      "relevant": false
+    },
+    {
+      "id": "302094422aab",
+      "url": "https://www.theguardian.com/uk-news/2026/nov/30/delia-smith-campaign-against-norfolk-datacentre-ai-risks",
+      "source": "The Guardian (IA)",
+      "publishedAt": "2026-11-30T19:48:14.000Z",
+      "title": "Delia Smith joins campaign against £1.2bn Norfolk datacentre",
+      "classifiedAt": "2026-12-02T00:18:05.989Z",
+      "relevant": false
+    },
+    {
+      "id": "dee0d1bce582",
+      "url": "https://www.theguardian.com/politics/2026/nov/30/andy-burnham-global-action-ai-avoid-significant-harm",
+      "source": "The Guardian (IA)",
+      "publishedAt": "2026-11-30T19:44:56.000Z",
+      "title": "Burnham calls for global action on AI to avoid ‘significant harm’",
+      "classifiedAt": "2026-12-02T00:18:05.989Z",
+      "relevant": false
+    },
+    {
+      "id": "8360d2d7d399",
+      "url": "https://www.nytimes.com/2026/11/29/business/mark-cuban-health-care-politics-ai-texas.html",
+      "source": "The New York Times (economia)",
+      "publishedAt": "2026-11-30T19:35:04.000Z",
+      "title": "‘I Am Not a Doomer’: Mark Cuban on Health Care, A.I. and Texas Politics",
+      "classifiedAt": "2026-12-02T00:18:05.989Z",
+      "relevant": false
+    },
+    {
+      "id": "cb8854a882f2",
+      "url": "https://www.theguardian.com/politics/2026/nov/30/andy-burnham-liaison-committee-ai-apocalypse",
+      "source": "The Guardian (IA)",
+      "publishedAt": "2026-11-30T19:12:22.000Z",
+      "title": "Welcome to the liaison committee, home to Andy Burnham’s cosy AI apocalypse | John Crace",
+      "classifiedAt": "2026-12-02T00:18:05.989Z",
+      "relevant": false
+    },
+    {
+      "id": "dc2ee63d6156",
+      "url": "https://www.cnbc.com/2026/11/30/jensen-huang-congress-hearings-nvidia-china.html",
+      "source": "CNBC (tecnologia)",
+      "publishedAt": "2026-11-30T18:52:15.000Z",
+      "title": "Jensen Huang faces Congress this week. The embattled CEO is in for a rough ride",
+      "classifiedAt": "2026-12-02T00:18:05.989Z",
+      "relevant": true,
+      "gaugeId": "macro",
+      "direction": "closer",
+      "magnitude": 1,
+      "confidence": 0.45,
+      "evidence": "reportagem",
+      "titlePt": "Jensen Huang enfrenta o Congresso nesta semana depois de voltar ao comando da Nvidia",
+      "summaryPt": "Huang foi readmitido como presidente-executivo a pedido do presidente Donald Trump e deve enfrentar sessões duras.",
+      "rationale": "Risco político sobre a líder do setor."
+    },
+    {
+      "id": "71e06904c638",
+      "url": "https://arstechnica.com/tech-policy/2026/11/nvidia-ceo-faces-congressional-grilling-on-china-spying-megaspeed-trump-ties",
+      "source": "Ars Technica",
+      "publishedAt": "2026-11-30T18:28:09.000Z",
+      "title": "Nvidia pressured to release Trump transcript before Congress grills Jensen Huang",
+      "classifiedAt": "2026-12-02T00:18:05.989Z",
+      "relevant": false
+    },
+    {
+      "id": "ab39475600ab",
+      "url": "https://www.bbc.co.uk/news/articles/cm0evxd9x850o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News (tecnologia)",
+      "publishedAt": "2026-11-30T18:23:03.000Z",
+      "title": "DWP cyber attack likely carried out using AI, says Burnham",
+      "classifiedAt": "2026-12-02T00:18:05.989Z",
+      "relevant": false
+    },
+    {
+      "id": "c5fbf616f3cf",
+      "url": "https://www.nytimes.com/2026/11/30/business/dealbook/jensen-huang-washington-hearings.html",
+      "source": "The New York Times (economia)",
+      "publishedAt": "2026-11-30T17:41:48.000Z",
+      "title": "Jensen Huang in the Hot Seat",
+      "classifiedAt": "2026-12-02T00:18:05.989Z",
+      "relevant": false
+    },
+    {
+      "id": "31f3973df91b",
+      "url": "https://www.ft.com/content/0729dd21-af59-4f59-a1ad-aca66967012f?syn-25a6b1a6=1",
+      "source": "Financial Times (tecnologia)",
+      "publishedAt": "2026-11-30T17:19:14.000Z",
+      "title": "Burnham warns of AI ‘tipping point’ after cyber attack on UK welfare system",
+      "classifiedAt": "2026-12-02T00:18:05.989Z",
+      "relevant": false
+    },
+    {
+      "id": "c9bd8c23add2",
+      "url": "https://redir.folha.com.br/redir/online/tec/rss091/*https://c-level.folha.uol.com.br/ia/2026/11/prefeitura-de-maringa-muda-local-de-reuniao-sobre-data-center-bilionario-e-manifestantes-sao-barrados.shtml",
+      "source": "Folha de S.Paulo (tecnologia)",
+      "publishedAt": "2026-11-30T17:12:00.000Z",
+      "title": "Prefeitura de Maringá muda local de reunião sobre data center bilionário, e manifestantes são barrados",
+      "classifiedAt": "2026-12-02T00:18:05.989Z",
+      "relevant": false
+    },
+    {
+      "id": "bb93a523288f",
+      "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science",
+      "source": "TechCrunch (IA)",
+      "publishedAt": "2026-11-30T17:00:00.000Z",
+      "title": "New AI-driven chemistry discovery points the way to ‘alien science’",
+      "classifiedAt": "2026-12-02T00:18:05.989Z",
+      "relevant": false
+    },
+    {
+      "id": "b9f86688f0e4",
+      "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy",
+      "source": "TechCrunch (IA)",
+      "publishedAt": "2026-11-30T16:44:41.000Z",
+      "title": "Google backtracks on controversial AI training policy",
+      "classifiedAt": "2026-12-02T00:18:05.989Z",
+      "relevant": false
+    },
+    {
+      "id": "16cce5f2ac5b",
+      "url": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements",
+      "source": "TechCrunch (IA)",
+      "publishedAt": "2026-11-30T16:15:45.000Z",
+      "title": "Nvidia tightens chip controls with new hires and tracking requirements",
+      "classifiedAt": "2026-12-02T00:18:05.989Z",
+      "relevant": false
+    },
+    {
+      "id": "3888b3c78a88",
+      "url": "https://www.nytimes.com/2026/11/30/business/nvidia-compliance-officer-chips.html",
+      "source": "The New York Times (tecnologia)",
+      "publishedAt": "2026-11-30T16:08:48.000Z",
+      "title": "Nvidia Tightens Chip Controls With Chief Compliance Officer and Tracking Software",
+      "classifiedAt": "2026-12-02T00:18:05.989Z",
+      "relevant": false
+    },
+    {
+      "id": "9a409556b36f",
+      "url": "https://www.cnbc.com/2026/11/30/nvidia-ai-chip-export-controls-jensen-huang.html",
+      "source": "CNBC (tecnologia)",
+      "publishedAt": "2026-11-30T16:01:13.000Z",
+      "title": "Nvidia strengthens AI chip export controls as Jensen Huang heads to Congress",
+      "classifiedAt": "2026-12-02T00:18:05.989Z",
+      "relevant": true,
+      "gaugeId": "demand",
+      "direction": "closer",
+      "magnitude": 1,
+      "confidence": 0.45,
+      "evidence": "reportagem",
+      "titlePt": "Nvidia reforça controles de exportação de chips antes de Huang ir ao Congresso",
+      "summaryPt": "A empresa vai contratar um diretor de conformidade e exigir rastreamento dos chips vendidos no exterior.",
+      "rationale": "Controles mais rígidos podem reduzir vendas em mercados de risco."
+    },
+    {
+      "id": "92f4c18d2673",
+      "url": "https://www.theguardian.com/technology/2026/nov/30/dwp-hack-ai-andy-burnham",
+      "source": "The Guardian (IA)",
+      "publishedAt": "2026-11-30T15:45:27.000Z",
+      "title": "DWP hack was enabled by AI, Andy Burnham tells MPs",
+      "classifiedAt": "2026-12-02T00:18:05.989Z",
+      "relevant": false
+    },
+    {
+      "id": "c1d0af23140a",
+      "url": "https://www.cnbc.com/2026/11/30/us-chip-curbs-china-ai-models.html",
+      "source": "CNBC (tecnologia)",
+      "publishedAt": "2026-11-30T15:09:23.000Z",
+      "title": "The U.S. shut a chip loophole. Could China’s AI momentum stall?",
+      "classifiedAt": "2026-12-02T00:18:05.989Z",
+      "relevant": false
+    },
+    {
+      "id": "0a7d1cee499f",
+      "url": "https://redir.folha.com.br/redir/online/tec/rss091/*https://c-level.folha.uol.com.br/ia/2026/11/openai-recorre-de-decisao-na-india-sobre-violacao-de-direitos-autorais.shtml",
+      "source": "Folha de S.Paulo (tecnologia)",
+      "publishedAt": "2026-11-30T15:01:00.000Z",
+      "title": "OpenAI recorre de decisão na Índia sobre violação de direitos autorais por IA",
+      "classifiedAt": "2026-12-02T00:18:05.989Z",
+      "relevant": false
+    },
+    {
+      "id": "b868e1c1f903",
+      "url": "https://redir.folha.com.br/redir/online/tec/rss091/*https://c-level.folha.uol.com.br/ia/2026/11/amazon-lanca-aplicativos-de-documentos-e-planilhas-para-desafiar-microsoft.shtml",
+      "source": "Folha de S.Paulo (tecnologia)",
+      "publishedAt": "2026-11-30T14:23:00.000Z",
+      "title": "Amazon lança aplicativos de documentos e planilhas para desafiar Microsoft",
+      "classifiedAt": "2026-12-02T00:18:05.989Z",
+      "relevant": false
+    },
+    {
+      "id": "3ff5b94ac073",
+      "url": "https://redir.folha.com.br/redir/online/tec/rss091/*https://c-level.folha.uol.com.br/ia/2026/11/google-aposta-em-ia-capaz-de-se-aperfeicoar-para-liderar-corrida-do-setor.shtml",
+      "source": "Folha de S.Paulo (tecnologia)",
+      "publishedAt": "2026-11-30T14:01:00.000Z",
+      "title": "Google aposta em IA capaz de se aperfeiçoar para liderar corrida do setor",
+      "classifiedAt": "2026-12-02T00:18:05.989Z",
+      "relevant": false
+    },
+    {
+      "id": "653262929ed6",
+      "url": "https://www.theguardian.com/commentisfree/2026/nov/30/europe-america-ai-destroy-world-china-adapting",
+      "source": "The Guardian (IA)",
+      "publishedAt": "2026-11-30T12:23:38.000Z",
+      "title": "In the west, people think AI will destroy the world. In China, they see it very differently | Lavender Au",
+      "classifiedAt": "2026-12-02T00:18:05.989Z",
+      "relevant": false
+    },
+    {
+      "id": "6f8ff4dbd5c2",
+      "url": "https://www.theguardian.com/politics/2026/nov/30/burnham-must-prioritise-ai-protect-british-people-jobs-liz-kendall",
+      "source": "The Guardian (IA)",
+      "publishedAt": "2026-11-30T12:00:52.000Z",
+      "title": "Burnham must change AI strategy to protect British people and jobs, says Kendall",
+      "classifiedAt": "2026-12-02T00:18:05.989Z",
+      "relevant": false
+    },
+    {
+      "id": "77a141c0e9f7",
+      "url": "https://www.cnbc.com/2026/11/30/tech-on-a-tear-but-nvidia-ceo-testimony-looms-over-the-ai-trade.html",
+      "source": "CNBC (tecnologia)",
+      "publishedAt": "2026-11-30T11:54:51.000Z",
+      "title": "Tech on a tear but Nvidia CEO testimony looms over the AI trade",
+      "classifiedAt": "2026-12-02T00:18:05.989Z",
+      "relevant": false
+    },
+    {
+      "id": "0faeebdaa1fd",
+      "url": "https://redir.folha.com.br/redir/online/tec/rss091/*https://c-level.folha.uol.com.br/ia/2026/11/gigabyte-rastreia-chips-proibidos-da-nvidia-supostamente-encontrados-na-china.shtml",
+      "source": "Folha de S.Paulo (tecnologia)",
+      "publishedAt": "2026-11-30T11:48:00.000Z",
+      "title": "Gigabyte rastreia chips proibidos da Nvidia supostamente encontrados na China",
+      "classifiedAt": "2026-12-02T00:18:05.989Z",
+      "relevant": false
+    },
+    {
+      "id": "1686515cb44e",
+      "url": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News (economia)",
+      "publishedAt": "2026-11-30T10:17:10.000Z",
+      "title": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
+      "classifiedAt": "2026-12-02T00:19:50.435Z",
+      "relevant": false
+    },
+    {
+      "id": "1288bd8b8bf2",
+      "url": "https://www.nytimes.com/2026/11/30/business/taiwan-chips-industrial-policy.html",
+      "source": "The New York Times (economia)",
+      "publishedAt": "2026-11-30T10:00:57.000Z",
+      "title": "What Taiwan Can Teach America About Building a Chip Industry",
+      "classifiedAt": "2026-12-02T00:19:50.435Z",
+      "relevant": false
+    },
+    {
+      "id": "6cb5fc7dfbf5",
+      "url": "https://www.theguardian.com/technology/2026/nov/30/blanchett-winslet-mckellen-action-against-ai-deepfakes",
+      "source": "The Guardian (IA)",
+      "publishedAt": "2026-11-30T08:00:33.000Z",
+      "title": "Blanchett, Winslet and McKellen call for action against ‘malicious’ AI deepfakes",
+      "classifiedAt": "2026-12-02T00:19:50.435Z",
+      "relevant": false
+    },
+    {
+      "id": "8cefde558c18",
+      "url": "https://www.cnbc.com/2026/11/30/nvidia-sakana-ai-foundation-models-depreciate.html",
+      "source": "CNBC (tecnologia)",
+      "publishedAt": "2026-11-30T07:20:26.000Z",
+      "title": "Nvidia-backed Sakana AI CEO says foundation models are among history’s fastest-depreciating assets",
+      "classifiedAt": "2026-12-02T00:19:50.435Z",
+      "relevant": true,
+      "gaugeId": "technology",
+      "direction": "closer",
+      "magnitude": 1,
+      "confidence": 0.45,
+      "evidence": "opiniao",
+      "titlePt": "CEO da Sakana AI diz que modelos de base estão entre os ativos que mais rápido se depreciam",
+      "summaryPt": "David Ha afirmou que avanços em IA podem derrubar o valor de modelos já treinados.",
+      "rationale": "Depreciação rápida ameaça o retorno do investimento em modelos."
+    },
+    {
+      "id": "9b3f57eba103",
+      "url": "https://redir.folha.com.br/redir/online/tec/rss091/*https://c-level.folha.uol.com.br/ia/2026/11/ceo-da-nvidia-enfrenta-desconfianca-no-congresso-do-eua-com-chips-china-e-espionagem.shtml",
+      "source": "Folha de S.Paulo (tecnologia)",
+      "publishedAt": "2026-11-30T07:00:00.000Z",
+      "title": "CEO da Nvidia enfrenta desconfiança no Congresso dos EUA, com chips, China e espionagem",
+      "classifiedAt": "2026-12-02T00:19:50.435Z",
+      "relevant": false
+    },
+    {
+      "id": "9ff5b767d92a",
+      "url": "https://www.bbc.co.uk/news/articles/cm9d75xx5x33o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News (economia)",
+      "publishedAt": "2026-11-30T06:07:45.000Z",
+      "title": "'My blood was boiling' - AI photos of broken items used in refund claims against small businesses",
+      "classifiedAt": "2026-12-02T00:19:50.435Z",
+      "relevant": false
+    },
+    {
+      "id": "194315ee3df2",
+      "url": "https://www.theguardian.com/australia-news/2026/nov/30/hear-the-eerily-human-ai-bots-cold-calling-australians-about-their-super",
+      "source": "The Guardian (IA)",
+      "publishedAt": "2026-11-30T06:00:30.000Z",
+      "title": "Hear the eerily human AI bots cold calling Australians about their super",
+      "classifiedAt": "2026-12-02T00:19:50.435Z",
+      "relevant": false
+    },
+    {
+      "id": "ea0cfa9cf5d6",
+      "url": "https://redir.folha.com.br/redir/online/tec/rss091/*https://www1.folha.uol.com.br/colunas/ronaldolemos/2026/11/para-a-ia-cidades-brasileiras-sao-feias-e-inseguras.shtml",
+      "source": "Folha de S.Paulo (tecnologia)",
+      "publishedAt": "2026-11-29T16:00:00.000Z",
+      "title": "Para a IA, cidades brasileiras são feias e inseguras",
+      "classifiedAt": "2026-12-02T00:19:50.435Z",
+      "relevant": false
+    },
+    {
+      "id": "b3463d679e78",
+      "url": "https://redir.folha.com.br/redir/online/tec/rss091/*https://c-level.folha.uol.com.br/ia/2026/11/trump-afirma-que-agencia-planeja-obrigar-uso-do-termo-superinteligencia-para-ia.shtml",
+      "source": "Folha de S.Paulo (tecnologia)",
+      "publishedAt": "2026-11-29T15:56:00.000Z",
+      "title": "Trump afirma que agência planeja obrigar uso do termo superinteligência para IA",
+      "classifiedAt": "2026-12-02T00:19:50.435Z",
+      "relevant": false
+    },
+    {
+      "id": "3ad5db9e9ab7",
+      "url": "https://redir.folha.com.br/redir/online/tec/rss091/*https://c-level.folha.uol.com.br/ia/2026/11/empresas-de-ia-impulsionam-alugueis-de-escritorios-em-nova-york-e-apertam-oferta-ja-restrita.shtml",
+      "source": "Folha de S.Paulo (tecnologia)",
+      "publishedAt": "2026-11-29T15:03:00.000Z",
+      "title": "Empresas de IA impulsionam aluguéis de escritórios em Nova York e apertam oferta já restrita",
+      "classifiedAt": "2026-12-02T00:19:50.435Z",
+      "relevant": false
+    },
+    {
+      "id": "9ea6855fd3cd",
+      "url": "https://redir.folha.com.br/redir/online/tec/rss091/*https://c-level.folha.uol.com.br/ia/2026/11/serpro-vai-construir-dois-data-centers-a-r-3-bi-para-processar-informacoes-da-reforma-tributaria-diz-presidente.shtml",
+      "source": "Folha de S.Paulo (tecnologia)",
+      "publishedAt": "2026-11-29T14:00:00.000Z",
+      "title": "Serpro vai construir dois data centers a R$ 3 bi para processar informações da reforma tributária, diz presidente",
+      "classifiedAt": "2026-12-02T00:19:50.435Z",
+      "relevant": false
+    },
+    {
+      "id": "5ba407c4c138",
+      "url": "https://www.nytimes.com/2026/11/28/business/ai-offices-nyc-perplexity.html",
+      "source": "The New York Times (economia)",
+      "publishedAt": "2026-11-29T03:06:38.000Z",
+      "title": "A.I. Companies Race for Space in New York, a City That Doesn’t Have Much of It",
+      "classifiedAt": "2026-12-02T00:19:50.435Z",
+      "relevant": true,
+      "gaugeId": "sentiment",
+      "direction": "closer",
+      "magnitude": 1,
+      "confidence": 0.45,
+      "evidence": "reportagem",
+      "titlePt": "Empresas de IA disputam escritórios em Nova York, que tem pouco espaço",
+      "summaryPt": "O boom da IA deve levar o mercado de escritórios de Manhattan ao melhor ano desde 2000.",
+      "rationale": "Riqueza do setor transbordando para imóveis, sinal típico de fase avançada."
+    },
+    {
+      "id": "afca77558b6c",
+      "url": "https://redir.folha.com.br/redir/online/tec/rss091/*https://c-level.folha.uol.com.br/ia/2026/11/ia-acaba-com-era-do-software-barato-e-cria-industria-pesada-que-se-autodestroi.shtml",
+      "source": "Folha de S.Paulo (tecnologia)",
+      "publishedAt": "2026-11-29T02:00:00.000Z",
+      "title": "IA acaba com era do software barato e cria indústria pesada que se autodestrói",
+      "classifiedAt": "2026-12-02T00:19:50.435Z",
+      "relevant": false
+    },
+    {
+      "id": "83723fd30aef",
+      "url": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News (tecnologia)",
+      "publishedAt": "2026-11-28T11:35:34.000Z",
+      "title": "OpenAI counter-sues Apple over alleged theft of trade secrets",
+      "classifiedAt": "2026-12-02T00:19:50.435Z",
+      "relevant": false
+    },
+    {
+      "id": "6c82d0907cc3",
+      "url": "https://www.theguardian.com/business/2026/nov/28/ai-bots-wreak-havoc-uk-restaurant-bookings-meta-muse",
+      "source": "The Guardian (economia)",
+      "publishedAt": "2026-11-28T08:00:34.000Z",
+      "title": "‘I told it to never call me again’: AI bots wreak havoc with UK restaurant bookings",
+      "classifiedAt": "2026-12-02T00:19:50.435Z",
+      "relevant": false
+    },
+    {
+      "id": "32533c8e3786",
+      "url": "https://redir.folha.com.br/redir/online/tec/rss091/*https://c-level.folha.uol.com.br/ia/2026/11/data-centers-usam-recursos-brasileiros-sem-contribuir-para-desenvolvimento-do-pais-diz-nina-da-hora.shtml",
+      "source": "Folha de S.Paulo (tecnologia)",
+      "publishedAt": "2026-11-28T07:00:00.000Z",
+      "title": "Data centers usam recursos brasileiros sem contribuir para desenvolvimento do país, diz Nina da Hora",
+      "classifiedAt": "2026-12-02T00:19:50.435Z",
+      "relevant": false
+    },
+    {
+      "id": "6c28d4e2ed47",
+      "url": "https://redir.folha.com.br/redir/online/tec/rss091/*https://c-level.folha.uol.com.br/ia/2026/11/ia-vira-economista-e-produz-profusao-de-estudos-mas-erra-e-ainda-nao-iguala-humanos-em-boas-ideias.shtml",
+      "source": "Folha de S.Paulo (tecnologia)",
+      "publishedAt": "2026-11-28T03:30:00.000Z",
+      "title": "IA vira economista e produz profusão de estudos, mas erra e ainda não iguala humanos em boas ideias",
+      "classifiedAt": "2026-12-02T00:19:50.435Z",
+      "relevant": false
+    },
+    {
+      "id": "ecd790245e38",
+      "url": "https://www.bbc.co.uk/news/articles/c64gn8pe5eeqo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News (tecnologia)",
+      "publishedAt": "2026-11-28T01:30:50.000Z",
+      "title": "How gamers are using AI and leaked files to clone Grand Theft Auto 6",
+      "classifiedAt": "2026-12-02T00:19:50.435Z",
+      "relevant": false
+    },
+    {
+      "id": "53860584cb1d",
+      "url": "https://www.nytimes.com/2026/11/27/business/nvidia-jensen-huang-trump-markets.html",
+      "source": "The New York Times (economia)",
+      "publishedAt": "2026-11-27T22:16:28.000Z",
+      "title": "How to Live Calmly, Despite Stock Market Whiplash",
+      "classifiedAt": "2026-12-02T00:19:50.435Z",
+      "relevant": false
+    },
+    {
+      "id": "aac0da8ce510",
+      "url": "https://www.nytimes.com/2026/11/27/business/fatih-birol-iea-cop31-electrification.html",
+      "source": "The New York Times (economia)",
+      "publishedAt": "2026-11-27T15:18:58.000Z",
+      "title": "Climate Talks Imploded, but the ‘Age of Electricity’ Rolls On, Energy Chief Says",
+      "classifiedAt": "2026-12-02T00:19:50.435Z",
+      "relevant": false
+    },
+    {
+      "id": "41209e3c7e99",
+      "url": "https://www.cnbc.com/2026/11/25/nvidia-kevin-warsh-fed-market-signals.html",
+      "source": "CNBC (mercados)",
+      "publishedAt": "2026-11-27T13:29:43.000Z",
+      "title": "Liesman: Nvidia whiplash tests Kevin Warsh’s push to read market signals",
+      "classifiedAt": "2026-12-02T00:19:50.435Z",
+      "relevant": false
+    },
+    {
+      "id": "6d461eaccbb8",
+      "url": "https://www.nytimes.com/2026/11/26/business/dennys-jensen-huang-nvidia-plaque.html",
+      "source": "The New York Times (tecnologia)",
+      "publishedAt": "2026-11-27T10:17:23.000Z",
+      "title": "Jensen Huang Is Back, and So Is His Plaque at Denny’s",
+      "classifiedAt": "2026-12-02T00:19:50.435Z",
+      "relevant": false
+    },
+    {
+      "id": "ba864737484f",
+      "url": "https://redir.folha.com.br/redir/online/tec/rss091/*https://c-level.folha.uol.com.br/ia/2026/11/data-center-de-r-3-bi-em-atibaia-mobiliza-orgaos-federais-enquanto-prefeitura-nega-ter-recebido-projeto.shtml",
+      "source": "Folha de S.Paulo (tecnologia)",
+      "publishedAt": "2026-11-27T07:00:00.000Z",
+      "title": "Data center de R$ 3 bi em Atibaia mobiliza órgãos federais, enquanto prefeitura nega ter recebido projeto",
+      "classifiedAt": "2026-12-02T00:19:50.435Z",
+      "relevant": false
+    },
+    {
+      "id": "73ba92bcafe8",
+      "url": "https://www.nytimes.com/2026/11/26/business/nvidia-southeast-asia-sales.html",
+      "source": "The New York Times (tecnologia)",
+      "publishedAt": "2026-11-27T02:45:41.000Z",
+      "title": "Nvidia Halts Sales to Southeast Asia as U.S. Tightens China Restrictions",
+      "classifiedAt": "2026-12-02T00:19:50.435Z",
+      "relevant": true,
+      "gaugeId": "demand",
+      "direction": "closer",
+      "magnitude": 2,
+      "confidence": 0.65,
+      "evidence": "reportagem",
+      "titlePt": "Nvidia suspende vendas ao Sudeste Asiático com o aperto dos EUA sobre a China",
+      "summaryPt": "A suspensão atingiu quatro países e segue nova regra que exige licença para essas vendas.",
+      "rationale": "Perda de mercado relevante para a líder do setor."
+    },
+    {
+      "id": "68d12cc1e2c8",
+      "url": "https://www.bbc.co.uk/news/articles/cqevr4lnd1nxo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News (economia)",
+      "publishedAt": "2026-11-26T23:08:12.000Z",
+      "title": "Asia made a big AI bet on Nvidia. What happens now?",
+      "classifiedAt": "2026-12-02T00:19:50.435Z",
+      "relevant": false
+    },
+    {
+      "id": "37c53964f6b5",
+      "url": "https://www.cnbc.com/2026/11/26/semiconductor-chips-are-the-new-oil-heres-why.html",
+      "source": "CNBC (mercados)",
+      "publishedAt": "2026-11-26T17:52:15.000Z",
+      "title": "Semiconductor chips are the new oil. Here's why",
+      "classifiedAt": "2026-12-02T00:19:50.435Z",
+      "relevant": true,
+      "gaugeId": "demand",
+      "direction": "farther",
+      "magnitude": 1,
+      "confidence": 0.55,
+      "evidence": "dado",
+      "titlePt": "Exportações de semicondutores superam as de petróleo e gás pela primeira vez em 2026",
+      "summaryPt": "O boom da IA impulsionou a demanda por chips.",
+      "rationale": "Dado de comércio que confirma demanda forte."
+    },
+    {
+      "id": "b934334e836a",
+      "url": "https://www.cnbc.com/2026/11/26/nvidias-volatile-swings-expose-risks-of-single-stock-etfs.html",
+      "source": "CNBC (mercados)",
+      "publishedAt": "2026-11-26T16:00:01.000Z",
+      "title": "Buyer beware? Nvidia's volatile swings expose risks of single-stock ETFs",
+      "classifiedAt": "2026-12-02T00:19:50.435Z",
+      "relevant": false
+    },
+    {
+      "id": "eafc105471f2",
+      "url": "https://www.nytimes.com/2026/11/26/business/energy-environment/vertical-data-center-kansas-city.html",
+      "source": "The New York Times (economia)",
+      "publishedAt": "2026-11-26T15:12:12.000Z",
+      "title": "Data Center Developer Wanted to Build Up, Not Out. Kansas City Said No.",
+      "classifiedAt": "2026-12-02T00:19:50.435Z",
+      "relevant": false
+    },
+    {
+      "id": "405c5579fa1b",
+      "url": "https://redir.folha.com.br/redir/online/tec/rss091/*https://c-level.folha.uol.com.br/ia/2026/11/regras-americanas-podem-atrasar-modelos-de-ia-de-empresas-chinesas.shtml",
+      "source": "Folha de S.Paulo (tecnologia)",
+      "publishedAt": "2026-11-26T14:53:00.000Z",
+      "title": "Regras americanas podem atrasar modelos de IA de empresas chinesas",
+      "classifiedAt": "2026-12-02T00:19:50.435Z",
+      "relevant": false
+    },
+    {
+      "id": "b300048811d1",
+      "url": "https://redir.folha.com.br/redir/online/tec/rss091/*https://c-level.folha.uol.com.br/ia/2026/11/inteligencia-dos-eua-se-divide-sobre-alice-huang-ser-espia-da-china.shtml",
+      "source": "Folha de S.Paulo (tecnologia)",
+      "publishedAt": "2026-11-26T12:41:00.000Z",
+      "title": "Inteligência dos EUA se divide sobre Alice Huang ser espiã da China",
+      "classifiedAt": "2026-12-02T00:19:50.435Z",
+      "relevant": false
+    },
+    {
+      "id": "071fb3b45141",
+      "url": "https://redir.folha.com.br/redir/online/tec/rss091/*https://c-level.folha.uol.com.br/ia/2026/11/nvidia-orienta-suspensao-de-envio-de-chips-para-quatro-paises-do-sudeste-asiatico.shtml",
+      "source": "Folha de S.Paulo (tecnologia)",
+      "publishedAt": "2026-11-26T11:32:00.000Z",
+      "title": "Nvidia orienta suspensão de envio de chips para quatro países do Sudeste Asiático",
+      "classifiedAt": "2026-12-02T00:19:50.435Z",
+      "relevant": false
+    },
+    {
+      "id": "27217ba3506c",
+      "url": "https://www.bbc.co.uk/news/articles/cwp836l8n1jgo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News (tecnologia)",
+      "publishedAt": "2026-11-26T09:27:44.000Z",
+      "title": "Musk's plan to send a million SpaceX data satellites into space approved",
+      "classifiedAt": "2026-12-02T00:19:50.435Z",
+      "relevant": false
+    },
+    {
+      "id": "5bfa4d5f1dbd",
+      "url": "https://www.cnbc.com/2026/11/26/mispricing-risk-fund-managers-ai-volatility.html",
+      "source": "CNBC (mercados)",
+      "publishedAt": "2026-11-26T05:36:01.000Z",
+      "title": "Beware higher correlation but nab high U.S. credit yields, fund managers say",
+      "classifiedAt": "2026-12-02T00:19:50.435Z",
+      "relevant": false
+    },
+    {
+      "id": "bca523541b99",
+      "url": "https://www.nytimes.com/2026/11/25/technology/thanksgiving-ai-doom-family.html",
+      "source": "The New York Times (tecnologia)",
+      "publishedAt": "2026-11-25T22:44:56.000Z",
+      "title": "How to Talk to Your Family About A.I. Doom at Thanksgiving",
+      "classifiedAt": "2026-12-02T00:19:50.435Z",
+      "relevant": false
+    },
+    {
+      "id": "8e1c50f85748",
+      "url": "https://www.nytimes.com/2026/11/25/technology/anthropic-stock-tech-start-ups.html",
+      "source": "The New York Times (tecnologia)",
+      "publishedAt": "2026-11-25T21:30:58.000Z",
+      "title": "Anthropic’s Stock Debut Could Hurt Tech Start-Ups",
+      "classifiedAt": "2026-12-02T00:19:50.435Z",
+      "relevant": false
+    },
+    {
+      "id": "cf6ef0e3bca9",
+      "url": "https://redir.folha.com.br/redir/online/tec/rss091/*https://c-level.folha.uol.com.br/ia/2026/11/ia-x-ferrovias-duas-historias-de-expansao-dos-investimentos.shtml",
+      "source": "Folha de S.Paulo (tecnologia)",
+      "publishedAt": "2026-11-25T21:15:00.000Z",
+      "title": "IA X ferrovias: duas histórias de expansão dos investimentos",
+      "classifiedAt": "2026-12-02T00:19:50.435Z",
+      "relevant": false
+    },
+    {
+      "id": "cd3d52570f47",
+      "url": "https://redir.folha.com.br/redir/online/tec/rss091/*https://c-level.folha.uol.com.br/ia/2026/11/eua-autorizam-spacex-a-lancar-1-milhao-de-satelites-para-criar-data-centers-no-espaco.shtml",
+      "source": "Folha de S.Paulo (tecnologia)",
+      "publishedAt": "2026-11-25T19:21:00.000Z",
+      "title": "EUA autorizam SpaceX a lançar 1 milhão de satélites para criar data centers no espaço",
+      "classifiedAt": "2026-12-02T00:19:50.435Z",
+      "relevant": false
+    },
+    {
+      "id": "092caf82715c",
+      "url": "https://www.cnbc.com/2026/11/25/openai-ipo-odds-2027-prediction-markets.html",
+      "source": "CNBC (mercados)",
+      "publishedAt": "2026-11-25T17:08:03.000Z",
+      "title": "Prediction markets push OpenAI IPO expectations later into 2027",
+      "classifiedAt": "2026-12-02T00:19:50.435Z",
+      "relevant": true,
+      "gaugeId": "financing",
+      "direction": "closer",
+      "magnitude": 1,
+      "confidence": 0.4,
+      "evidence": "dado",
+      "titlePt": "Mercados de previsão adiam a expectativa de IPO da OpenAI para mais tarde em 2027",
+      "summaryPt": "Apostadores reduziram a chance de a OpenAI confirmar a abertura de capital antes de junho de 2027.",
+      "rationale": "Sinal de mercado sobre dificuldade de captação, indireto."
+    },
+    {
+      "id": "dd9641ab20f4",
+      "url": "https://www.cnbc.com/2026/11/25/jensen-huang-nvidia-ai-talent-race.html",
+      "source": "CNBC (mercados)",
+      "publishedAt": "2026-11-25T14:29:00.000Z",
+      "title": "Jensen Huang's Nvidia return shows the U.S.-China AI race is about more than chips",
+      "classifiedAt": "2026-12-02T00:19:50.435Z",
+      "relevant": false
+    },
+    {
+      "id": "6f408c5051c1",
+      "url": "https://redir.folha.com.br/redir/online/tec/rss091/*https://c-level.folha.uol.com.br/ia/2026/11/huang-violou-lei-para-exportar-chips-para-china-diz-lider-da-oposicao-no-senado-dos-eua.shtml",
+      "source": "Folha de S.Paulo (tecnologia)",
+      "publishedAt": "2026-11-25T13:14:00.000Z",
+      "title": "Huang violou lei para exportar chips para China, diz líder da oposição no Senado dos EUA",
+      "classifiedAt": "2026-12-02T00:19:50.435Z",
+      "relevant": false
+    },
+    {
+      "id": "6e3b241239d3",
+      "url": "https://redir.folha.com.br/redir/online/tec/rss091/*https://c-level.folha.uol.com.br/ia/2026/11/retorno-de-huang-a-nvidia-traz-a-tona-debate-sobre-ia-de-codigo-aberto.shtml",
+      "source": "Folha de S.Paulo (tecnologia)",
+      "publishedAt": "2026-11-25T11:51:00.000Z",
+      "title": "Retorno de Huang à Nvidia traz à tona debate sobre IA de código aberto",
+      "classifiedAt": "2026-12-02T00:19:50.435Z",
+      "relevant": false
+    },
+    {
+      "id": "f8801b7b8515",
+      "url": "https://redir.folha.com.br/redir/online/tec/rss091/*https://www1.folha.uol.com.br/tec/2026/11/ray-ban-e-meta-sao-alvo-de-acoes-na-alemanha-por-oculos-inteligentes.shtml",
+      "source": "Folha de S.Paulo (tecnologia)",
+      "publishedAt": "2026-11-24T19:52:00.000Z",
+      "title": "Ray-Ban e Meta são alvo de ações na Alemanha por óculos inteligentes",
+      "classifiedAt": "2026-12-02T00:19:50.435Z",
+      "relevant": false
+    },
+    {
+      "id": "278c97d3efff",
+      "url": "https://redir.folha.com.br/redir/online/tec/rss091/*https://c-level.folha.uol.com.br/ia/2026/11/meta-e-tiktok-se-unem-ao-google-contra-mudancas-na-lei-de-direitos-autorais-da-indonesia-sobre-ia.shtml",
+      "source": "Folha de S.Paulo (tecnologia)",
+      "publishedAt": "2026-11-24T17:22:00.000Z",
+      "title": "Meta e TikTok se unem ao Google contra mudanças na lei de direitos autorais da Indonésia sobre IA",
+      "classifiedAt": "2026-12-02T00:19:50.435Z",
+      "relevant": false
+    },
+    {
+      "id": "a8f2047cb45c",
+      "url": "https://redir.folha.com.br/redir/online/tec/rss091/*https://c-level.folha.uol.com.br/ia/2026/11/chefe-da-onu-pede-acordo-global-para-conter-riscos-da-ia.shtml",
+      "source": "Folha de S.Paulo (tecnologia)",
+      "publishedAt": "2026-11-24T01:40:00.000Z",
+      "title": "Chefe da ONU pede acordo global para conter riscos da IA",
+      "classifiedAt": "2026-12-02T00:19:50.435Z",
+      "relevant": false
+    },
+    {
+      "id": "d2e2e4149beb",
+      "url": "https://redir.folha.com.br/redir/online/tec/rss091/*https://c-level.folha.uol.com.br/ia/2026/11/oregon-e-virginia-processam-spacex-por-imagens-sexualizadas-geradas-por-ia.shtml",
+      "source": "Folha de S.Paulo (tecnologia)",
+      "publishedAt": "2026-11-23T23:07:00.000Z",
+      "title": "Oregon e Virgínia processam SpaceX por imagens sexualizadas geradas por IA",
+      "classifiedAt": "2026-12-02T00:19:50.435Z",
+      "relevant": false
+    },
+    {
+      "id": "efc83263c6cf",
+      "url": "https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-ceo-market-rally.html",
+      "source": "CNBC (mercados)",
+      "publishedAt": "2026-11-23T18:00:47.000Z",
+      "title": "‘This establishes a bottom’: Jensen Huang’s return seen as likely to stop market sell-off, for now",
+      "classifiedAt": "2026-12-02T00:19:50.435Z",
+      "relevant": false
+    },
+    {
+      "id": "3f165bd97ff1",
+      "url": "https://redir.folha.com.br/redir/online/tec/rss091/*https://c-level.folha.uol.com.br/ia/2026/11/amazon-negocia-compra-de-startup-de-ia-por-us-75-bilhoes.shtml",
+      "source": "Folha de S.Paulo (tecnologia)",
+      "publishedAt": "2026-11-23T17:31:00.000Z",
+      "title": "Amazon negocia compra de startup de IA por US$ 7,5 bilhões",
+      "classifiedAt": "2026-12-02T00:19:50.435Z",
+      "relevant": false
+    },
+    {
+      "id": "bbf88cb79272",
+      "url": "https://redir.folha.com.br/redir/online/tec/rss091/*https://c-level.folha.uol.com.br/ia/2026/11/nvidia-reconduz-jensen-huang-ao-cargo-de-ceo.shtml",
+      "source": "Folha de S.Paulo (tecnologia)",
+      "publishedAt": "2026-11-23T14:12:00.000Z",
+      "title": "Nvidia reconduz Jensen Huang ao cargo de CEO, e ações disparam 31%",
+      "classifiedAt": "2026-12-02T00:19:50.435Z",
+      "relevant": true,
+      "gaugeId": "valuations",
+      "direction": "farther",
+      "magnitude": 2,
+      "confidence": 0.5,
+      "evidence": "dado",
+      "titlePt": "Nvidia reconduz Jensen Huang ao cargo de CEO, e ações disparam 31%",
+      "summaryPt": "A empresa anunciou a volta do fundador na segunda-feira (23), revertendo parte das perdas recentes.",
+      "rationale": "Reduz a incerteza de liderança na líder do setor, embora com volatilidade extrema."
+    },
+    {
+      "id": "d87cae0ae0da",
+      "url": "https://redir.folha.com.br/redir/online/tec/rss091/*https://c-level.folha.uol.com.br/ia/2026/11/espionagem-chinesa-que-mira-chips-de-ia-antecede-escandalo-envolvendo-nvidia.shtml",
+      "source": "Folha de S.Paulo (tecnologia)",
+      "publishedAt": "2026-11-23T09:00:00.000Z",
+      "title": "Espionagem chinesa que mira chips de IA antecede escândalo envolvendo Nvidia",
+      "classifiedAt": "2026-12-02T00:19:50.435Z",
+      "relevant": false
+    },
+    {
+      "id": "50ad25e84ec6",
+      "url": "https://redir.folha.com.br/redir/online/tec/rss091/*https://c-level.folha.uol.com.br/ia/2026/11/cientista-da-openai-propoe-limitar-uso-de-ia-no-setor-com-base-na-inteligencia-dos-modelos.shtml",
+      "source": "Folha de S.Paulo (tecnologia)",
+      "publishedAt": "2026-11-23T00:34:00.000Z",
+      "title": "Cientista da OpenAI propõe limitar uso de IA no setor com base na inteligência dos modelos",
+      "classifiedAt": "2026-12-02T00:19:50.435Z",
+      "relevant": false
+    },
+    {
+      "id": "8fce329df41e",
+      "url": "https://www.bbc.co.uk/news/articles/cqe9k09j9jv4o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News (economia)",
+      "publishedAt": "2026-11-23T00:08:00.000Z",
+      "title": "San Francisco is enjoying an AI boom, but worries about a crash are growing",
+      "classifiedAt": "2026-12-02T00:19:50.435Z",
+      "relevant": false
+    },
+    {
+      "id": "a0d7596760db",
+      "url": "https://redir.folha.com.br/redir/online/tec/rss091/*https://www1.folha.uol.com.br/colunas/ronaldolemos/2026/11/ia-e-matematica-entramos-na-era-das-verdades-que-nao-entendemos.shtml",
+      "source": "Folha de S.Paulo (tecnologia)",
+      "publishedAt": "2026-11-22T17:00:00.000Z",
+      "title": "IA e matemática: entramos na era das verdades que não entendemos",
+      "classifiedAt": "2026-12-02T00:19:50.435Z",
+      "relevant": false
+    },
+    {
+      "id": "325a2c9f2298",
+      "url": "https://redir.folha.com.br/redir/online/tec/rss091/*https://c-level.folha.uol.com.br/ia/2026/11/henry-shevlin-do-google-deepmind-esta-e-a-parte-mais-importante-de-ser-humano.shtml",
+      "source": "Folha de S.Paulo (tecnologia)",
+      "publishedAt": "2026-11-22T00:09:00.000Z",
+      "title": "Henry Shevlin, do Google DeepMind: 'Esta é a parte mais importante de ser humano'",
+      "classifiedAt": "2026-12-02T00:19:50.435Z",
+      "relevant": false
+    },
+    {
+      "id": "89108c948a96",
+      "url": "https://redir.folha.com.br/redir/online/tec/rss091/*https://c-level.folha.uol.com.br/ia/2026/11/alice-huang-caso-de-ex-ceo-da-nvidia-conectava-empresas-e-abastecia-mercado-clandestino-de-chips.shtml",
+      "source": "Folha de S.Paulo (tecnologia)",
+      "publishedAt": "2026-11-21T20:16:00.000Z",
+      "title": "Alice Huang, caso de ex-CEO da Nvidia, conectava empresas e abastecia mercado clandestino de chips",
+      "classifiedAt": "2026-12-02T00:19:50.435Z",
+      "relevant": false
+    },
+    {
+      "id": "886cb6cd15cf",
+      "url": "https://redir.folha.com.br/redir/online/tec/rss091/*https://c-level.folha.uol.com.br/ia/2026/11/acoes-de-tecnologia-dos-eua-desabam-na-pior-semana-desde-a-crise-da-covid-19.shtml",
+      "source": "Folha de S.Paulo (tecnologia)",
+      "publishedAt": "2026-11-21T11:00:00.000Z",
+      "title": "Ações de tecnologia dos EUA desabam na pior semana desde a crise da Covid-19",
+      "classifiedAt": "2026-12-02T00:19:50.435Z",
+      "relevant": true,
+      "gaugeId": "valuations",
+      "direction": "closer",
+      "magnitude": 3,
+      "confidence": 0.7,
+      "evidence": "dado",
+      "titlePt": "Ações de tecnologia dos EUA desabam na pior semana desde a crise da Covid-19",
+      "summaryPt": "As ações do setor tiveram a maior queda semanal desde que a pandemia abalou os mercados.",
+      "rationale": "Queda ampla e intensa concentrada no setor ligado à IA."
+    },
+    {
+      "id": "a059d2ca6c32",
+      "url": "https://redir.folha.com.br/redir/online/tec/rss091/*https://c-level.folha.uol.com.br/ia/2026/11/eua-investigam-contabilidade-da-nvidia-em-meio-a-crise-envolvendo-ex-ceo-diz-jornal.shtml",
+      "source": "Folha de S.Paulo (tecnologia)",
+      "publishedAt": "2026-11-20T21:24:00.000Z",
+      "title": "EUA investigam contabilidade da Nvidia em meio à crise envolvendo ex-CEO, diz jornal",
+      "classifiedAt": "2026-12-02T00:19:50.435Z",
+      "relevant": true,
+      "gaugeId": "valuations",
+      "direction": "closer",
+      "magnitude": 3,
+      "confidence": 0.6,
+      "evidence": "reportagem",
+      "titlePt": "SEC investiga a contabilidade da Nvidia em meio à crise envolvendo o ex-CEO, diz jornal",
+      "summaryPt": "A comissão de valores dos EUA estaria examinando as práticas contábeis da empresa.",
+      "rationale": "Dúvida sobre a qualidade dos números da maior empresa do setor."
+    },
+    {
+      "id": "ca0b6701fd38",
+      "url": "https://www.cnbc.com/2026/11/20/sp-500-8000-kalshi-odds-ai-selloff.html",
+      "source": "CNBC (mercados)",
+      "publishedAt": "2026-11-20T19:59:03.000Z",
+      "title": "Prediction markets outlook for stocks in 2026 dims amid AI sell-off",
+      "classifiedAt": "2026-12-02T00:19:50.435Z",
+      "relevant": false
+    },
+    {
+      "id": "96625ac2ccf7",
+      "url": "https://redir.folha.com.br/redir/online/tec/rss091/*https://c-level.folha.uol.com.br/ia/2026/11/trump-ameaca-impor-taxas-pesadas-a-empresas-dos-eua-que-construirem-data-centers-no-exterior.shtml",
+      "source": "Folha de S.Paulo (tecnologia)",
+      "publishedAt": "2026-11-20T19:36:00.000Z",
+      "title": "Trump ameaça impor taxas pesadas a empresas dos EUA que construírem data centers no exterior",
+      "classifiedAt": "2026-12-02T00:19:50.435Z",
+      "relevant": true,
+      "gaugeId": "macro",
+      "direction": "closer",
+      "magnitude": 1,
+      "confidence": 0.5,
+      "evidence": "reportagem",
+      "titlePt": "Trump ameaça impor taxas pesadas a empresas dos EUA que construírem data centers no exterior",
+      "summaryPt": "O presidente afirmou que pretende taxar quem levar data centers para fora do país.",
+      "rationale": "Risco regulatório sobre o custo da infraestrutura."
+    },
+    {
+      "id": "c46f017e0b22",
+      "url": "https://redir.folha.com.br/redir/online/tec/rss091/*https://c-level.folha.uol.com.br/ia/2026/11/executivo-faz-fortuna-com-ipo-da-anthropic-mas-ganho-poderia-ser-maior.shtml",
+      "source": "Folha de S.Paulo (tecnologia)",
+      "publishedAt": "2026-11-20T19:29:00.000Z",
+      "title": "Executivo faz fortuna com IPO da Anthropic, mas ganho poderia ser maior",
+      "classifiedAt": "2026-12-02T00:19:50.435Z",
+      "relevant": false
+    },
+    {
+      "id": "3cad82db7acb",
+      "url": "https://redir.folha.com.br/redir/online/tec/rss091/*https://c-level.folha.uol.com.br/ia/2026/11/nao-queremos-morrer-manifestantes-criticam-criadora-do-claude-anthropic-apos-ipo.shtml",
+      "source": "Folha de S.Paulo (tecnologia)",
+      "publishedAt": "2026-11-20T18:03:00.000Z",
+      "title": "'Não queremos morrer': manifestantes criticam criadora do Claude, Anthropic, após IPO",
+      "classifiedAt": "2026-12-02T00:19:50.435Z",
+      "relevant": false
+    },
+    {
+      "id": "e9731737891c",
+      "url": "https://redir.folha.com.br/redir/online/tec/rss091/*https://c-level.folha.uol.com.br/ia/2026/11/ia-nao-representa-risco-para-a-humanidade-e-superinteligencia-nao-vira-dos-modelos-atuais-diz-yann-le-cun.shtml",
+      "source": "Folha de S.Paulo (tecnologia)",
+      "publishedAt": "2026-11-20T18:00:00.000Z",
+      "title": "IA não representa risco para a humanidade e superinteligência não virá dos modelos atuais, diz Yann Le Cun",
+      "classifiedAt": "2026-12-02T00:19:50.435Z",
+      "relevant": false
+    },
+    {
+      "id": "3a93bbe858c5",
+      "url": "https://redir.folha.com.br/redir/online/tec/rss091/*https://c-level.folha.uol.com.br/ia/2026/11/lagarde-do-bce-diz-que-ameacas-ciberneticas-ampliadas-pela-ia-sao-sua-principal-preocupacao.shtml",
+      "source": "Folha de S.Paulo (tecnologia)",
+      "publishedAt": "2026-11-20T17:29:00.000Z",
+      "title": "Lagarde, do BCE, diz que ameaças cibernéticas ampliadas pela IA são sua principal preocupação",
+      "classifiedAt": "2026-12-02T00:19:50.435Z",
+      "relevant": false
+    },
+    {
+      "id": "fa2a7647297b",
+      "url": "https://redir.folha.com.br/redir/online/tec/rss091/*https://c-level.folha.uol.com.br/ia/2026/11/um-mal-necessario-como-a-anthropic-conseguiu-realizar-seu-ipo.shtml",
+      "source": "Folha de S.Paulo (tecnologia)",
+      "publishedAt": "2026-11-20T16:15:00.000Z",
+      "title": "'Um mal necessário': como a Anthropic conseguiu realizar seu IPO",
+      "classifiedAt": "2026-12-02T00:19:50.435Z",
+      "relevant": false
+    },
+    {
+      "id": "d82d1bdd0fcc",
+      "url": "https://redir.folha.com.br/redir/online/tec/rss091/*https://c-level.folha.uol.com.br/ia/2026/11/editora-lpm-vai-a-justica-contra-openai-por-suposta-violacao-de-direitos-autorais.shtml",
+      "source": "Folha de S.Paulo (tecnologia)",
+      "publishedAt": "2026-11-20T16:10:00.000Z",
+      "title": "Editora L&PM vai à Justiça contra OpenAI por suposta violação de direitos autorais",
+      "classifiedAt": "2026-12-02T00:19:50.435Z",
+      "relevant": false
+    },
+    {
+      "id": "fb329336ea33",
+      "url": "https://www.cnbc.com/2026/11/20/equity-issuance-bull-market-problem.html",
+      "source": "CNBC (mercados)",
+      "publishedAt": "2026-11-20T14:15:29.000Z",
+      "title": "The bull market has a new problem. The 'smart money' is selling",
+      "classifiedAt": "2026-12-02T00:19:50.435Z",
+      "relevant": true,
+      "gaugeId": "sentiment",
+      "direction": "closer",
+      "magnitude": 2,
+      "confidence": 0.6,
+      "evidence": "reportagem",
+      "titlePt": "O mercado em alta tem um novo problema: o 'dinheiro esperto' está vendendo",
+      "summaryPt": "Empresas estão trocando recompras de ações por emissões, aumentando a oferta de papéis; o IPO de US$ 81 bi da Anthropic é o maior exemplo.",
+      "rationale": "Troca de recompra por emissão é sinal clássico de topo de ciclo."
+    },
+    {
+      "id": "a3a766e6679a",
+      "url": "https://redir.folha.com.br/redir/online/tec/rss091/*https://c-level.folha.uol.com.br/ia/2026/11/ia-confundiu-pacote-de-doritos-com-arma-afirma-acao-movida-por-adolescentes.shtml",
+      "source": "Folha de S.Paulo (tecnologia)",
+      "publishedAt": "2026-11-20T13:54:00.000Z",
+      "title": "IA confundiu pacote de Doritos com arma, afirma ação movida por adolescentes",
+      "classifiedAt": "2026-12-02T00:19:50.435Z",
+      "relevant": false
+    },
+    {
+      "id": "e505aeed238c",
+      "url": "https://redir.folha.com.br/redir/online/tec/rss091/*https://c-level.folha.uol.com.br/ia/2026/11/acoes-da-anthropic-caem-enquanto-temores-sobre-o-boom-da-ia-dominam-os-mercados.shtml",
+      "source": "Folha de S.Paulo (tecnologia)",
+      "publishedAt": "2026-11-20T11:48:00.000Z",
+      "title": "Ações da Anthropic caem 9% e se aproximam do preço do IPO",
+      "classifiedAt": "2026-12-02T00:19:50.435Z",
+      "relevant": true,
+      "gaugeId": "valuations",
+      "direction": "closer",
+      "magnitude": 1,
+      "confidence": 0.45,
+      "evidence": "dado",
+      "titlePt": "Ações da Anthropic caem 9% e se aproximam do preço do IPO",
+      "summaryPt": "Os papéis chegaram a cair 10% e foram negociados a US$ 87,30, perto dos US$ 83 da oferta.",
+      "rationale": "Esfriamento rápido após a estreia recorde."
+    },
+    {
+      "id": "265062dfc927",
+      "url": "https://redir.folha.com.br/redir/online/tec/rss091/*https://c-level.folha.uol.com.br/ia/2026/11/tsmc-endurece-restricoes-a-chips-de-ia-da-china-apos-novas-regras-dos-eua-fecharem-brecha-na-fabricacao-dizem-fontes.shtml",
+      "source": "Folha de S.Paulo (tecnologia)",
+      "publishedAt": "2026-11-20T11:33:00.000Z",
+      "title": "TSMC endurece restrições a chips de IA da China após novas regras dos EUA fecharem brecha na fabricação, dizem fontes",
+      "classifiedAt": "2026-12-02T00:19:50.435Z",
+      "relevant": false
+    },
+    {
+      "id": "5b5e77b6ee8e",
+      "url": "https://www.bbc.co.uk/news/articles/c6d94pzk9vleo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News (economia)",
+      "publishedAt": "2026-11-20T07:32:19.000Z",
+      "title": "Should AI be judging our credit worthiness?",
+      "classifiedAt": "2026-12-02T00:19:50.435Z",
+      "relevant": false
+    },
+    {
+      "id": "79aec758e2e0",
+      "url": "https://redir.folha.com.br/redir/online/tec/rss091/*https://c-level.folha.uol.com.br/ia/2026/11/eua-aprovaram-venda-de-chips-da-nvidia-e-da-amd-a-empresas-chinesas.shtml",
+      "source": "Folha de S.Paulo (tecnologia)",
+      "publishedAt": "2026-11-20T07:00:00.000Z",
+      "title": "EUA aprovaram venda de chips da Nvidia e da AMD a empresas chinesas",
+      "classifiedAt": "2026-12-02T00:19:50.435Z",
+      "relevant": false
+    },
+    {
+      "id": "0b00270f222c",
+      "url": "https://redir.folha.com.br/redir/online/tec/rss091/*https://c-level.folha.uol.com.br/ia/2026/11/google-ameaca-seu-proprio-negocio-de-buscas-com-investida-em-ia.shtml",
+      "source": "Folha de S.Paulo (tecnologia)",
+      "publishedAt": "2026-11-20T07:00:00.000Z",
+      "title": "Google ameaça seu próprio negócio de buscas com investida em IA",
+      "classifiedAt": "2026-12-02T00:19:50.435Z",
+      "relevant": false
+    },
+    {
+      "id": "1e4866a62c51",
+      "url": "https://redir.folha.com.br/redir/online/tec/rss091/*https://c-level.folha.uol.com.br/ia/2026/11/alguns-dos-maiores-investidores-do-golfo-persico-apostaram-bilhoes-de-dolares-na-anthropic.shtml",
+      "source": "Folha de S.Paulo (tecnologia)",
+      "publishedAt": "2026-11-20T07:00:00.000Z",
+      "title": "Alguns dos maiores investidores do golfo Pérsico apostaram bilhões de dólares na Anthropic",
+      "classifiedAt": "2026-12-02T00:19:50.435Z",
+      "relevant": false
+    },
+    {
       "id": "6a473a96dfd3",
       "url": "https://www.ft.com/content/c7ad2e0c-efd1-40c2-a5a8-819ced8acf5b?syn-25a6b1a6=1",
       "source": "Financial Times (tecnologia)",
@@ -7929,23 +9833,6 @@
       "titlePt": "Palantir tem receita 93% maior no trimestre e eleva projeção do ano",
       "summaryPt": "A receita do segundo trimestre subiu a US$ 1,94 bi e o lucro ajustado por ação cresceu 156%.",
       "rationale": "Resultado forte sustenta a demanda por software de IA."
-    },
-    {
-      "id": "29c0318af657",
-      "url": "https://invezz.com/news/2026/07/25/why-are-nvidia-backed-coreweave-nebius-and-iren-stocks-plunging",
-      "source": "Invezz",
-      "publishedAt": "2026-07-25T12:00:00.000Z",
-      "title": "Why are Nvidia-backed CoreWeave, Nebius and IREN stocks plunging?",
-      "classifiedAt": "2026-11-12T04:58:23.895Z",
-      "relevant": true,
-      "gaugeId": "valuations",
-      "direction": "closer",
-      "magnitude": 2,
-      "confidence": 0.55,
-      "evidence": "reportagem",
-      "titlePt": "Por que as ações das neoclouds ligadas à Nvidia estão despencando",
-      "summaryPt": "CoreWeave, Nebius e IREN caíram forte com custos maiores de servidores, memória e chips e nova concorrência. A IREN está 47% abaixo do pico do ano e a CoreWeave tem 27% das ações vendidas a descoberto.",
-      "rationale": "Queda forte em empresas alavancadas do elo mais frágil da cadeia de IA."
     }
   ]
 }

@@ -4,9 +4,9 @@
     "methodVersion": 2,
     "notice": "Classificação manual por IA, a partir de manchetes. A atualização diária automática ainda não está ligada."
   },
-  "index": 76,
-  "baseIndex": 72,
-  "secondsToMidnight": 220,
+  "index": 72,
+  "baseIndex": 71,
+  "secondsToMidnight": 253,
   "deadline": {
     "fromMonths": 3,
     "toMonths": 12
@@ -16,50 +16,50 @@
     "toPercent": 65
   },
   "confidence": "média",
-  "deltaSeconds7d": 52,
-  "updatedAt": "2026-11-20T05:59:31.772Z",
+  "deltaSeconds7d": -36,
+  "updatedAt": "2026-12-02T00:21:46.899Z",
   "gauges": [
     {
       "id": "financing",
       "name": "Crédito e alavancagem",
       "weight": 0.25,
-      "score": 89,
-      "weeklyDelta": 3
+      "score": 88,
+      "weeklyDelta": 1
     },
     {
       "id": "valuations",
       "name": "Valuations e concentração",
       "weight": 0.17,
-      "score": 90,
-      "weeklyDelta": 5
+      "score": 89,
+      "weeklyDelta": -2
     },
     {
       "id": "capex",
       "name": "Investimento contra receita",
       "weight": 0.18,
-      "score": 72,
-      "weeklyDelta": 0
+      "score": 71,
+      "weeklyDelta": -1
     },
     {
       "id": "sentiment",
       "name": "Euforia e emissão de ações",
       "weight": 0.12,
-      "score": 69,
-      "weeklyDelta": 2
+      "score": 66,
+      "weeklyDelta": -2
     },
     {
       "id": "demand",
       "name": "Demanda real e adoção",
       "weight": 0.12,
       "score": 32,
-      "weeklyDelta": 1
+      "weeklyDelta": 0
     },
     {
       "id": "macro",
       "name": "Gatilhos: juros, liquidez e regulação",
       "weight": 0.12,
-      "score": 64,
-      "weeklyDelta": 4
+      "score": 59,
+      "weeklyDelta": -3
     },
     {
       "id": "technology",
@@ -71,22 +71,22 @@
   ],
   "priceSignal": {
     "label": "Nasdaq Composite",
-    "asOf": "2026-11-19",
-    "lastValue": 23879.2,
+    "asOf": "2026-11-30",
+    "lastValue": 24479.2,
     "peakValue": 27599.9,
     "peakDate": "2026-10-06",
-    "tradingDaysSincePeak": 32,
-    "drawdownPercent": 13.5,
+    "tradingDaysSincePeak": 38,
+    "drawdownPercent": 11.3,
     "phase": {
       "id": "correction",
       "label": "Correção"
     },
-    "progress": 0.116,
-    "baseIndex": 72.28882352301416,
-    "adjustedIndex": 75.50405895905057,
+    "progress": 0.044,
+    "baseIndex": 70.60264280958964,
+    "adjustedIndex": 71.88328967999455,
     "baseRates": {
       "from": "1971-02-05",
-      "to": "2026-11-19",
+      "to": "2026-11-30",
       "events": 39,
       "reached20": 18,
       "reached30": 10,
@@ -99,106 +99,66 @@
     }
   },
   "weeklySummary": {
-    "headline": "IPO recorde da Anthropic coincide com queda das bolsas, e o relógio avança 52 s",
-    "text": "A Anthropic levantou mais de US$ 81 bi, a maior oferta da história, e as ações dos EUA caíram mais de 2% no dia da estreia (19/11). A SoftBank despencou 16% na Ásia, e o Nasdaq está 13,5% abaixo da máxima de 6 de outubro.\n\nA Nvidia perdeu US$ 669 bi em seis pregões após a saída de Jensen Huang, e as atas do Fed indicam mais altas de juros. TSMC e Samsung pausaram envios de chips à China. Valuations (+5), gatilhos (+4) e crédito (+3) mais subiram.",
-    "asOf": "2026-11-20T05:59:28.992Z"
+    "headline": "Volta de Huang e alívio nas bolsas afastam o ponteiro em 36 s, mas a OpenAI preocupa",
+    "text": "Depois da pior semana das ações de tecnologia desde a Covid (até 21/11), a Nvidia reconduziu Jensen Huang e suas ações subiram 31% em 23/11. O Nasdaq reduziu a queda para 11,3% abaixo da máxima de 6 de outubro, ainda em correção.\n\nO risco segue alto: investidores da OpenAI duvidam da avaliação e da captação, e SpaceX e CoreWeave recorrem a dívida lastreada em chips. Gatilhos (−3), valuations (−2) e euforia (−2) recuaram; crédito subiu (+1).",
+    "asOf": "2026-12-02T00:21:44.862Z"
   },
   "history": [
     {
-      "date": "2026-07-25",
-      "index": 59.1
-    },
-    {
-      "date": "2026-07-26",
-      "index": 59.1
-    },
-    {
-      "date": "2026-07-27",
-      "index": 59.1
-    },
-    {
-      "date": "2026-07-28",
-      "index": 59.1
-    },
-    {
-      "date": "2026-07-29",
-      "index": 59.1
-    },
-    {
-      "date": "2026-07-30",
-      "index": 59.1
-    },
-    {
-      "date": "2026-07-31",
-      "index": 59.1
-    },
-    {
-      "date": "2026-08-01",
-      "index": 59.1
-    },
-    {
-      "date": "2026-08-02",
-      "index": 59.1
-    },
-    {
-      "date": "2026-08-03",
-      "index": 59.1
-    },
-    {
       "date": "2026-08-04",
-      "index": 59
+      "index": 58.9
     },
     {
       "date": "2026-08-05",
-      "index": 59
+      "index": 58.9
     },
     {
       "date": "2026-08-06",
-      "index": 59.2
+      "index": 59.1
     },
     {
       "date": "2026-08-07",
-      "index": 59.2
+      "index": 59.1
     },
     {
       "date": "2026-08-08",
-      "index": 59.2
+      "index": 59.1
     },
     {
       "date": "2026-08-09",
-      "index": 59.2
+      "index": 59.1
     },
     {
       "date": "2026-08-10",
-      "index": 59.2
+      "index": 59.1
     },
     {
       "date": "2026-08-11",
-      "index": 59.5
+      "index": 59.4
     },
     {
       "date": "2026-08-12",
-      "index": 59.5
+      "index": 59.4
     },
     {
       "date": "2026-08-13",
-      "index": 59.5
+      "index": 59.4
     },
     {
       "date": "2026-08-14",
-      "index": 59.5
+      "index": 59.4
     },
     {
       "date": "2026-08-15",
-      "index": 59.5
+      "index": 59.4
     },
     {
       "date": "2026-08-16",
-      "index": 59.5
+      "index": 59.4
     },
     {
       "date": "2026-08-17",
-      "index": 59.4
+      "index": 59.3
     },
     {
       "date": "2026-08-18",
@@ -206,31 +166,31 @@
     },
     {
       "date": "2026-08-19",
-      "index": 59.4
+      "index": 59.3
     },
     {
       "date": "2026-08-20",
-      "index": 59.4
+      "index": 59.3
     },
     {
       "date": "2026-08-21",
-      "index": 59.4
+      "index": 59.3
     },
     {
       "date": "2026-08-22",
-      "index": 59.4
+      "index": 59.3
     },
     {
       "date": "2026-08-23",
-      "index": 59.4
+      "index": 59.3
     },
     {
       "date": "2026-08-24",
-      "index": 59.4
+      "index": 59.3
     },
     {
       "date": "2026-08-25",
-      "index": 59.4
+      "index": 59.3
     },
     {
       "date": "2026-08-26",
@@ -238,31 +198,31 @@
     },
     {
       "date": "2026-08-27",
-      "index": 59.3
+      "index": 59.2
     },
     {
       "date": "2026-08-28",
-      "index": 59.3
+      "index": 59.2
     },
     {
       "date": "2026-08-29",
-      "index": 59.3
+      "index": 59.2
     },
     {
       "date": "2026-08-30",
-      "index": 59.3
+      "index": 59.2
     },
     {
       "date": "2026-08-31",
-      "index": 59.3
+      "index": 59.2
     },
     {
       "date": "2026-09-01",
-      "index": 59.3
+      "index": 59.2
     },
     {
       "date": "2026-09-02",
-      "index": 59.3
+      "index": 59.2
     },
     {
       "date": "2026-09-03",
@@ -294,15 +254,15 @@
     },
     {
       "date": "2026-09-10",
-      "index": 59.8
+      "index": 59.7
     },
     {
       "date": "2026-09-11",
-      "index": 59.8
+      "index": 59.7
     },
     {
       "date": "2026-09-12",
-      "index": 59.8
+      "index": 59.7
     },
     {
       "date": "2026-09-13",
@@ -314,11 +274,11 @@
     },
     {
       "date": "2026-09-15",
-      "index": 60
+      "index": 59.9
     },
     {
       "date": "2026-09-16",
-      "index": 60
+      "index": 59.9
     },
     {
       "date": "2026-09-17",
@@ -330,7 +290,7 @@
     },
     {
       "date": "2026-09-19",
-      "index": 60.2
+      "index": 60.1
     },
     {
       "date": "2026-09-20",
@@ -342,7 +302,7 @@
     },
     {
       "date": "2026-09-22",
-      "index": 60.3
+      "index": 60.2
     },
     {
       "date": "2026-09-23",
@@ -358,7 +318,7 @@
     },
     {
       "date": "2026-09-26",
-      "index": 60.2
+      "index": 60.1
     },
     {
       "date": "2026-09-27",
@@ -374,7 +334,7 @@
     },
     {
       "date": "2026-09-30",
-      "index": 60.1
+      "index": 60
     },
     {
       "date": "2026-10-01",
@@ -398,7 +358,7 @@
     },
     {
       "date": "2026-10-06",
-      "index": 60.1
+      "index": 60
     },
     {
       "date": "2026-10-07",
@@ -414,7 +374,7 @@
     },
     {
       "date": "2026-10-10",
-      "index": 60.4
+      "index": 60.3
     },
     {
       "date": "2026-10-11",
@@ -434,7 +394,7 @@
     },
     {
       "date": "2026-10-15",
-      "index": 60.8
+      "index": 60.7
     },
     {
       "date": "2026-10-16",
@@ -454,15 +414,15 @@
     },
     {
       "date": "2026-10-20",
-      "index": 61.4
+      "index": 61.3
     },
     {
       "date": "2026-10-21",
-      "index": 61.6
+      "index": 61.5
     },
     {
       "date": "2026-10-22",
-      "index": 63.1
+      "index": 63
     },
     {
       "date": "2026-10-23",
@@ -470,11 +430,11 @@
     },
     {
       "date": "2026-10-24",
-      "index": 64.2
+      "index": 64.1
     },
     {
       "date": "2026-10-25",
-      "index": 64.1
+      "index": 64
     },
     {
       "date": "2026-10-26",
@@ -482,7 +442,7 @@
     },
     {
       "date": "2026-10-27",
-      "index": 64.2
+      "index": 64.1
     },
     {
       "date": "2026-10-28",
@@ -574,11 +534,55 @@
     },
     {
       "date": "2026-11-19",
-      "index": 75
+      "index": 79.3
     },
     {
       "date": "2026-11-20",
+      "index": 79.9
+    },
+    {
+      "date": "2026-11-21",
+      "index": 79.9
+    },
+    {
+      "date": "2026-11-22",
+      "index": 74.7
+    },
+    {
+      "date": "2026-11-23",
       "index": 75.5
+    },
+    {
+      "date": "2026-11-24",
+      "index": 75.8
+    },
+    {
+      "date": "2026-11-25",
+      "index": 75.7
+    },
+    {
+      "date": "2026-11-26",
+      "index": 73.6
+    },
+    {
+      "date": "2026-11-27",
+      "index": 73.3
+    },
+    {
+      "date": "2026-11-28",
+      "index": 73.1
+    },
+    {
+      "date": "2026-11-29",
+      "index": 71.7
+    },
+    {
+      "date": "2026-11-30",
+      "index": 71.5
+    },
+    {
+      "date": "2026-12-01",
+      "index": 71.9
     }
   ]
 }

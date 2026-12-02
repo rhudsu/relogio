@@ -1,358 +1,378 @@
 [
   {
-    "id": "54bca3b9a46d",
+    "id": "1686515cb44e",
     "relevant": false
   },
   {
-    "id": "0a4eeca95ef8",
+    "id": "1288bd8b8bf2",
     "relevant": false
   },
   {
-    "id": "69a85382a6c6",
+    "id": "6cb5fc7dfbf5",
     "relevant": false
   },
   {
-    "id": "3a261481b746",
+    "id": "8cefde558c18",
     "relevant": true,
-    "gaugeId": "macro",
-    "direction": "closer",
-    "magnitude": 3,
-    "confidence": 0.75,
-    "evidence": "dado",
-    "titlePt": "Dirigentes do Fed esperam mais altas de juros e temem efeito da IA sobre a inflação, mostram as atas",
-    "summaryPt": "As atas da reunião de outubro mostram preocupação com o impacto da IA nos preços.",
-    "rationale": "Juros mais altos por mais tempo são o gatilho clássico de estouro."
-  },
-  {
-    "id": "23d48b37bf68",
-    "relevant": false
-  },
-  {
-    "id": "0d18078bd188",
-    "relevant": false
-  },
-  {
-    "id": "ab9779574333",
-    "relevant": false
-  },
-  {
-    "id": "d0d64858e5a4",
-    "relevant": false
-  },
-  {
-    "id": "a1372e88fab2",
-    "relevant": true,
-    "gaugeId": "demand",
+    "gaugeId": "technology",
     "direction": "closer",
     "magnitude": 1,
-    "confidence": 0.5,
-    "evidence": "reportagem",
-    "titlePt": "Tencent diz que novas restrições dos EUA podem desacelerar o treinamento de modelos",
-    "summaryPt": "A empresa chinesa avalia que as regras de importação de chips afetam seus planos.",
-    "rationale": "Efeito das restrições sobre a demanda por computação na China."
-  },
-  {
-    "id": "f21f255fd91a",
-    "relevant": false
-  },
-  {
-    "id": "4ce7164b6720",
-    "relevant": false
-  },
-  {
-    "id": "90962aa4badc",
-    "relevant": false
-  },
-  {
-    "id": "d5aaad9cd124",
-    "relevant": false
-  },
-  {
-    "id": "15adef1f1193",
-    "relevant": false
-  },
-  {
-    "id": "21b6886a42be",
-    "relevant": false
-  },
-  {
-    "id": "014bf46a0b34",
-    "relevant": false
-  },
-  {
-    "id": "5a03c26242b6",
-    "relevant": false
-  },
-  {
-    "id": "c716915da8b6",
-    "relevant": false
-  },
-  {
-    "id": "6cc48910c12b",
-    "relevant": true,
-    "gaugeId": "demand",
-    "direction": "closer",
-    "magnitude": 2,
-    "confidence": 0.65,
-    "evidence": "reportagem",
-    "titlePt": "Nvidia suspende envio à China de chips de IA aprovados pelos EUA",
-    "summaryPt": "A presidente interina Colette Kress disse que a empresa suspendeu o fornecimento.",
-    "rationale": "Perda de mercado relevante para a líder do setor."
-  },
-  {
-    "id": "51e07052dae0",
-    "relevant": false
-  },
-  {
-    "id": "88c202caa782",
-    "relevant": false
-  },
-  {
-    "id": "f2571879ac65",
-    "relevant": false
-  },
-  {
-    "id": "60ce8f1ae43d",
-    "relevant": false
-  },
-  {
-    "id": "1eb6c4f0c38d",
-    "relevant": true,
-    "gaugeId": "demand",
-    "direction": "farther",
-    "magnitude": 2,
-    "confidence": 0.7,
-    "evidence": "dado",
-    "titlePt": "Nvidia diz que não vai readmitir Huang e reporta vendas em alta",
-    "summaryPt": "A gigante de chips divulgou resultados fortes na terça-feira, depois da saída dramática de Jensen Huang.",
-    "rationale": "Resultado trimestral da líder do setor com demanda firme."
-  },
-  {
-    "id": "bc57daafde09",
-    "relevant": false
-  },
-  {
-    "id": "0129ad586490",
-    "relevant": false
-  },
-  {
-    "id": "3e19db2c7da4",
-    "relevant": false
-  },
-  {
-    "id": "352f1fdc3798",
-    "relevant": false
-  },
-  {
-    "id": "de277e4cdfc3",
-    "relevant": true,
-    "gaugeId": "demand",
-    "direction": "closer",
-    "magnitude": 1,
-    "confidence": 0.5,
+    "confidence": 0.45,
     "evidence": "opiniao",
-    "titlePt": "Presidente de gigante chinês alerta para risco de bolha na IA antes do encontro entre Xi e Trump",
-    "summaryPt": "Ele afirmou que a adoção de IA não está aumentando os lucros da maioria das empresas.",
-    "rationale": "Declaração de executivo sobre retorno da adoção."
+    "titlePt": "CEO da Sakana AI diz que modelos de base estão entre os ativos que mais rápido se depreciam",
+    "summaryPt": "David Ha afirmou que avanços em IA podem derrubar o valor de modelos já treinados.",
+    "rationale": "Depreciação rápida ameaça o retorno do investimento em modelos."
   },
   {
-    "id": "cf3dd25ee4a4",
+    "id": "9b3f57eba103",
     "relevant": false
   },
   {
-    "id": "bf763e72cdd5",
+    "id": "9ff5b767d92a",
     "relevant": false
   },
   {
-    "id": "7d91861a30f2",
+    "id": "194315ee3df2",
     "relevant": false
   },
   {
-    "id": "71566e5ba7c1",
+    "id": "ea0cfa9cf5d6",
     "relevant": false
   },
   {
-    "id": "ee07dddd23cf",
+    "id": "b3463d679e78",
     "relevant": false
   },
   {
-    "id": "846c8d5f937d",
+    "id": "3ad5db9e9ab7",
     "relevant": false
   },
   {
-    "id": "37bfc5eeb5ad",
+    "id": "9ea6855fd3cd",
     "relevant": false
   },
   {
-    "id": "3310a493ca30",
+    "id": "5ba407c4c138",
     "relevant": true,
-    "gaugeId": "macro",
-    "direction": "closer",
-    "magnitude": 2,
-    "confidence": 0.65,
-    "evidence": "reportagem",
-    "titlePt": "Governo Trump age para fechar brecha de chips de IA antes da viagem à China",
-    "summaryPt": "As regras reduziriam um mercado em expansão de vendas de chips avançados.",
-    "rationale": "Endurecimento de exportações limita o mercado de chips."
-  },
-  {
-    "id": "8e9eaa53a3e6",
-    "relevant": true,
-    "gaugeId": "macro",
-    "direction": "closer",
-    "magnitude": 1,
-    "confidence": 0.5,
-    "evidence": "reportagem",
-    "titlePt": "Califórnia processa a OpenAI por problemas de segurança de IA",
-    "summaryPt": "O procurador-geral acusa a empresa de não adotar salvaguardas adequadas.",
-    "rationale": "Risco legal e regulatório sobre uma líder do setor."
-  },
-  {
-    "id": "ebcb97b0e30f",
-    "relevant": true,
-    "gaugeId": "macro",
-    "direction": "closer",
-    "magnitude": 1,
-    "confidence": 0.5,
-    "evidence": "opiniao",
-    "titlePt": "Presidente do Fed, Kevin Warsh, destaca a importância da IA, mas diz que ela pode 'decepcionar'",
-    "summaryPt": "Declaração do chefe do banco central sobre o risco de a IA não entregar o esperado.",
-    "rationale": "Fala de autoridade, sem decisão nova."
-  },
-  {
-    "id": "9cd0c27d5e2b",
-    "relevant": false
-  },
-  {
-    "id": "c4c0742f007c",
-    "relevant": false
-  },
-  {
-    "id": "be0f439fc3d0",
-    "relevant": false
-  },
-  {
-    "id": "90e0a44e38f7",
-    "relevant": false
-  },
-  {
-    "id": "86b003c01ccc",
-    "relevant": false
-  },
-  {
-    "id": "db685c563e8a",
-    "relevant": false
-  },
-  {
-    "id": "4d6f012cbac1",
-    "relevant": true,
-    "gaugeId": "capex",
+    "gaugeId": "sentiment",
     "direction": "closer",
     "magnitude": 1,
     "confidence": 0.45,
     "evidence": "reportagem",
-    "titlePt": "Wall Street se prepara para os gastos da Anthropic",
-    "summaryPt": "O quadro financeiro da empresa pode ficar menos claro com a remuneração em ações e os custos de computação.",
-    "rationale": "Gasto alto depois do IPO."
+    "titlePt": "Empresas de IA disputam escritórios em Nova York, que tem pouco espaço",
+    "summaryPt": "O boom da IA deve levar o mercado de escritórios de Manhattan ao melhor ano desde 2000.",
+    "rationale": "Riqueza do setor transbordando para imóveis, sinal típico de fase avançada."
   },
   {
-    "id": "87178e51393f",
+    "id": "afca77558b6c",
     "relevant": false
   },
   {
-    "id": "379b11df032a",
+    "id": "83723fd30aef",
     "relevant": false
   },
   {
-    "id": "83667547c166",
+    "id": "6c82d0907cc3",
     "relevant": false
   },
   {
-    "id": "07151e18650a",
+    "id": "32533c8e3786",
     "relevant": false
   },
   {
-    "id": "8f4ff48b40c5",
+    "id": "6c28d4e2ed47",
     "relevant": false
   },
   {
-    "id": "41cb50f7ea8a",
+    "id": "ecd790245e38",
     "relevant": false
   },
   {
-    "id": "3fb6acdbe217",
+    "id": "53860584cb1d",
     "relevant": false
   },
   {
-    "id": "a8617b75cc0e",
+    "id": "aac0da8ce510",
     "relevant": false
   },
   {
-    "id": "b3512532ef01",
+    "id": "41209e3c7e99",
     "relevant": false
   },
   {
-    "id": "73506287a3be",
+    "id": "6d461eaccbb8",
     "relevant": false
   },
   {
-    "id": "c651b7d44ebb",
+    "id": "ba864737484f",
+    "relevant": false
+  },
+  {
+    "id": "73ba92bcafe8",
+    "relevant": true,
+    "gaugeId": "demand",
+    "direction": "closer",
+    "magnitude": 2,
+    "confidence": 0.65,
+    "evidence": "reportagem",
+    "titlePt": "Nvidia suspende vendas ao Sudeste Asiático com o aperto dos EUA sobre a China",
+    "summaryPt": "A suspensão atingiu quatro países e segue nova regra que exige licença para essas vendas.",
+    "rationale": "Perda de mercado relevante para a líder do setor."
+  },
+  {
+    "id": "68d12cc1e2c8",
+    "relevant": false
+  },
+  {
+    "id": "37c53964f6b5",
+    "relevant": true,
+    "gaugeId": "demand",
+    "direction": "farther",
+    "magnitude": 1,
+    "confidence": 0.55,
+    "evidence": "dado",
+    "titlePt": "Exportações de semicondutores superam as de petróleo e gás pela primeira vez em 2026",
+    "summaryPt": "O boom da IA impulsionou a demanda por chips.",
+    "rationale": "Dado de comércio que confirma demanda forte."
+  },
+  {
+    "id": "b934334e836a",
+    "relevant": false
+  },
+  {
+    "id": "eafc105471f2",
+    "relevant": false
+  },
+  {
+    "id": "405c5579fa1b",
+    "relevant": false
+  },
+  {
+    "id": "b300048811d1",
+    "relevant": false
+  },
+  {
+    "id": "071fb3b45141",
+    "relevant": false
+  },
+  {
+    "id": "27217ba3506c",
+    "relevant": false
+  },
+  {
+    "id": "5bfa4d5f1dbd",
+    "relevant": false
+  },
+  {
+    "id": "bca523541b99",
+    "relevant": false
+  },
+  {
+    "id": "8e1c50f85748",
+    "relevant": false
+  },
+  {
+    "id": "cf6ef0e3bca9",
+    "relevant": false
+  },
+  {
+    "id": "cd3d52570f47",
+    "relevant": false
+  },
+  {
+    "id": "092caf82715c",
     "relevant": true,
     "gaugeId": "financing",
     "direction": "closer",
-    "magnitude": 2,
-    "confidence": 0.55,
-    "evidence": "reportagem",
-    "titlePt": "Saída de Jensen Huang preocupa o mundo das startups de IA",
-    "summaryPt": "A Nvidia tem US$ 48 bi em participações em 229 empresas privadas.",
-    "rationale": "Financiamento circular concentrado na Nvidia."
+    "magnitude": 1,
+    "confidence": 0.4,
+    "evidence": "dado",
+    "titlePt": "Mercados de previsão adiam a expectativa de IPO da OpenAI para mais tarde em 2027",
+    "summaryPt": "Apostadores reduziram a chance de a OpenAI confirmar a abertura de capital antes de junho de 2027.",
+    "rationale": "Sinal de mercado sobre dificuldade de captação, indireto."
   },
   {
-    "id": "e11df0c1a697",
+    "id": "dd9641ab20f4",
     "relevant": false
   },
   {
-    "id": "2e3efae14075",
+    "id": "6f408c5051c1",
+    "relevant": false
+  },
+  {
+    "id": "6e3b241239d3",
+    "relevant": false
+  },
+  {
+    "id": "f8801b7b8515",
+    "relevant": false
+  },
+  {
+    "id": "278c97d3efff",
+    "relevant": false
+  },
+  {
+    "id": "a8f2047cb45c",
+    "relevant": false
+  },
+  {
+    "id": "d2e2e4149beb",
+    "relevant": false
+  },
+  {
+    "id": "efc83263c6cf",
+    "relevant": false
+  },
+  {
+    "id": "3f165bd97ff1",
+    "relevant": false
+  },
+  {
+    "id": "bbf88cb79272",
     "relevant": true,
-    "gaugeId": "capex",
+    "gaugeId": "valuations",
+    "direction": "farther",
+    "magnitude": 2,
+    "confidence": 0.5,
+    "evidence": "dado",
+    "titlePt": "Nvidia reconduz Jensen Huang ao cargo de CEO, e ações disparam 31%",
+    "summaryPt": "A empresa anunciou a volta do fundador na segunda-feira (23), revertendo parte das perdas recentes.",
+    "rationale": "Reduz a incerteza de liderança na líder do setor, embora com volatilidade extrema."
+  },
+  {
+    "id": "d87cae0ae0da",
+    "relevant": false
+  },
+  {
+    "id": "50ad25e84ec6",
+    "relevant": false
+  },
+  {
+    "id": "8fce329df41e",
+    "relevant": false
+  },
+  {
+    "id": "a0d7596760db",
+    "relevant": false
+  },
+  {
+    "id": "325a2c9f2298",
+    "relevant": false
+  },
+  {
+    "id": "89108c948a96",
+    "relevant": false
+  },
+  {
+    "id": "886cb6cd15cf",
+    "relevant": true,
+    "gaugeId": "valuations",
+    "direction": "closer",
+    "magnitude": 3,
+    "confidence": 0.7,
+    "evidence": "dado",
+    "titlePt": "Ações de tecnologia dos EUA desabam na pior semana desde a crise da Covid-19",
+    "summaryPt": "As ações do setor tiveram a maior queda semanal desde que a pandemia abalou os mercados.",
+    "rationale": "Queda ampla e intensa concentrada no setor ligado à IA."
+  },
+  {
+    "id": "a059d2ca6c32",
+    "relevant": true,
+    "gaugeId": "valuations",
+    "direction": "closer",
+    "magnitude": 3,
+    "confidence": 0.6,
+    "evidence": "reportagem",
+    "titlePt": "SEC investiga a contabilidade da Nvidia em meio à crise envolvendo o ex-CEO, diz jornal",
+    "summaryPt": "A comissão de valores dos EUA estaria examinando as práticas contábeis da empresa.",
+    "rationale": "Dúvida sobre a qualidade dos números da maior empresa do setor."
+  },
+  {
+    "id": "ca0b6701fd38",
+    "relevant": false
+  },
+  {
+    "id": "96625ac2ccf7",
+    "relevant": true,
+    "gaugeId": "macro",
+    "direction": "closer",
+    "magnitude": 1,
+    "confidence": 0.5,
+    "evidence": "reportagem",
+    "titlePt": "Trump ameaça impor taxas pesadas a empresas dos EUA que construírem data centers no exterior",
+    "summaryPt": "O presidente afirmou que pretende taxar quem levar data centers para fora do país.",
+    "rationale": "Risco regulatório sobre o custo da infraestrutura."
+  },
+  {
+    "id": "c46f017e0b22",
+    "relevant": false
+  },
+  {
+    "id": "3cad82db7acb",
+    "relevant": false
+  },
+  {
+    "id": "e9731737891c",
+    "relevant": false
+  },
+  {
+    "id": "3a93bbe858c5",
+    "relevant": false
+  },
+  {
+    "id": "fa2a7647297b",
+    "relevant": false
+  },
+  {
+    "id": "d82d1bdd0fcc",
+    "relevant": false
+  },
+  {
+    "id": "fb329336ea33",
+    "relevant": true,
+    "gaugeId": "sentiment",
     "direction": "closer",
     "magnitude": 2,
     "confidence": 0.6,
     "evidence": "reportagem",
-    "titlePt": "SpaceX planeja investir US$ 74 bi em data centers no Texas e no Arizona",
-    "summaryPt": "A empresa anunciou o plano na quinta-feira.",
-    "rationale": "Compromisso de capital grande em infraestrutura de IA."
+    "titlePt": "O mercado em alta tem um novo problema: o 'dinheiro esperto' está vendendo",
+    "summaryPt": "Empresas estão trocando recompras de ações por emissões, aumentando a oferta de papéis; o IPO de US$ 81 bi da Anthropic é o maior exemplo.",
+    "rationale": "Troca de recompra por emissão é sinal clássico de topo de ciclo."
   },
   {
-    "id": "b11f78109a56",
+    "id": "a3a766e6679a",
     "relevant": false
   },
   {
-    "id": "7f8f34b0f3a6",
-    "relevant": false
-  },
-  {
-    "id": "9edfe6282eb7",
+    "id": "e505aeed238c",
     "relevant": true,
-    "gaugeId": "capex",
+    "gaugeId": "valuations",
     "direction": "closer",
     "magnitude": 1,
-    "confidence": 0.5,
-    "evidence": "opiniao",
-    "titlePt": "IA segue como principal força do investimento empresarial nos EUA em 2027, prevê Goldman Sachs",
-    "summaryPt": "O banco projeta que os gastos anualizados com IA continuem a puxar o investimento.",
-    "rationale": "Projeção de gasto contínuo, sem dado novo."
+    "confidence": 0.45,
+    "evidence": "dado",
+    "titlePt": "Ações da Anthropic caem 9% e se aproximam do preço do IPO",
+    "summaryPt": "Os papéis chegaram a cair 10% e foram negociados a US$ 87,30, perto dos US$ 83 da oferta.",
+    "rationale": "Esfriamento rápido após a estreia recorde."
   },
   {
-    "id": "d2d1d7e2d9e5",
+    "id": "265062dfc927",
     "relevant": false
   },
   {
-    "id": "6d23c9939018",
+    "id": "5b5e77b6ee8e",
     "relevant": false
   },
   {
-    "id": "3ce081d2b68c",
+    "id": "79aec758e2e0",
+    "relevant": false
+  },
+  {
+    "id": "0b00270f222c",
+    "relevant": false
+  },
+  {
+    "id": "1e4866a62c51",
     "relevant": false
   }
 ]
