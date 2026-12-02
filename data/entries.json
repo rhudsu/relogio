@@ -1,5 +1,247 @@
 [
   {
+    "id": "dbe6c70ec9b1",
+    "date": "2026-12-01",
+    "source": "CNBC (tecnologia)",
+    "title": "Câmara aprova o projeto de licenciamento BAAJA, defendido pelos setores de energia e tecnologia",
+    "summary": "O projeto, já aprovado no Senado, reduz entraves à infraestrutura de energia ligada à IA.",
+    "url": "https://www.cnbc.com/2026/12/01/baaja-permitting-bill-house-vote-trump.html",
+    "gaugeId": "macro",
+    "evidence": "dado",
+    "deltaSeconds": -1.3
+  },
+  {
+    "id": "9243b7c2dcaa",
+    "date": "2026-12-01",
+    "source": "TechCrunch (IA)",
+    "title": "SpaceX planeja lançar US$ 19 bi em chips ao espaço por ano",
+    "summary": "SpaceX e Nvidia revelaram a configuração dos chips da futura constelação Starmind.",
+    "url": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year",
+    "gaugeId": "capex",
+    "evidence": "reportagem",
+    "deltaSeconds": 0.5
+  },
+  {
+    "id": "44b8edaf04ec",
+    "date": "2026-12-01",
+    "source": "CNBC (tecnologia)",
+    "title": "SpaceX e CoreWeave recorrem a estruturas especiais à medida que o financiamento da IA vai além dos títulos",
+    "summary": "As empresas usam veículos de propósito específico e empréstimos lastreados em chips.",
+    "url": "https://www.cnbc.com/2026/12/01/spacex-coreweave-ai-financing.html",
+    "gaugeId": "financing",
+    "evidence": "reportagem",
+    "deltaSeconds": 2
+  },
+  {
+    "id": "0ceb84711d57",
+    "date": "2026-12-01",
+    "source": "CNBC (tecnologia)",
+    "title": "EUA alertam que novas regras chinesas trazem 'riscos maiores' para empresas",
+    "summary": "O alerta veio um dia antes do depoimento de Jensen Huang no Congresso.",
+    "url": "https://www.cnbc.com/2026/11/30/trump-china-business-risks-nvidia.html",
+    "gaugeId": "macro",
+    "evidence": "reportagem",
+    "deltaSeconds": 0.4
+  },
+  {
+    "id": "dd2021315687",
+    "date": "2026-12-01",
+    "source": "Financial Times (tecnologia)",
+    "title": "Maiores mineradoras do mundo perdem US$ 500 bi com o boom da IA perdendo força",
+    "summary": "O índice MSCI de metais e mineração caiu mais de um quarto desde o pico de agosto.",
+    "url": "https://www.ft.com/content/88753f9b-75e1-4c0f-8950-257f9863c194?syn-25a6b1a6=1",
+    "gaugeId": "valuations",
+    "evidence": "dado",
+    "deltaSeconds": 1.7
+  },
+  {
+    "id": "f976ad366bda",
+    "date": "2026-12-01",
+    "source": "Financial Times (tecnologia)",
+    "title": "Cresce a dúvida de investidores da OpenAI sobre avaliação e necessidade de caixa",
+    "summary": "A dona do ChatGPT tem tido dificuldade para concluir uma rodada de captação, mesmo depois de reduzir o preço e a meta.",
+    "url": "https://www.ft.com/content/8426bab7-6a3a-474b-a900-e9cfc3a79b26?syn-25a6b1a6=1",
+    "gaugeId": "financing",
+    "evidence": "reportagem",
+    "deltaSeconds": 3.5
+  },
+  {
+    "id": "2b9bfd378d09",
+    "date": "2026-12-01",
+    "source": "Financial Times (tecnologia)",
+    "title": "Negócios da Nscale com clientes chineses de IA ficam sob escrutínio com novos controles dos EUA",
+    "summary": "Os contratos de locação da neocloud britânica com clientes chineses são maiores do que se sabia.",
+    "url": "https://www.ft.com/content/29cbb76b-4482-4515-913b-3f0fb090f20f?syn-25a6b1a6=1",
+    "gaugeId": "macro",
+    "evidence": "reportagem",
+    "deltaSeconds": 0.4
+  },
+  {
+    "id": "c44e1970b881",
+    "date": "2026-12-01",
+    "source": "Financial Times (tecnologia)",
+    "title": "Boom da IA leva exportações anuais da Coreia do Sul a US$ 1 tri pela primeira vez",
+    "summary": "A forte demanda por chips da Samsung e da SK Hynix pôs o país ao lado de EUA, China e Alemanha.",
+    "url": "https://www.ft.com/content/bf82d588-e242-433a-a6cd-bad504bd8eb8?syn-25a6b1a6=1",
+    "gaugeId": "demand",
+    "evidence": "dado",
+    "deltaSeconds": -1.4
+  },
+  {
+    "id": "bde04c4ebb2b",
+    "date": "2026-11-30",
+    "source": "Folha de S.Paulo (tecnologia)",
+    "title": "Israel vai instalar 200 mil chips da Nvidia em data centers até 2030",
+    "summary": "O plano é uma grande expansão da capacidade de computação do país.",
+    "url": "https://redir.folha.com.br/redir/online/tec/rss091/*https://c-level.folha.uol.com.br/ia/2026/11/israel-instalara-200-mil-chips-da-nvidia-em-data-centers-ate-2030.shtml",
+    "gaugeId": "demand",
+    "evidence": "reportagem",
+    "deltaSeconds": -0.4
+  },
+  {
+    "id": "dc2ee63d6156",
+    "date": "2026-11-30",
+    "source": "CNBC (tecnologia)",
+    "title": "Jensen Huang enfrenta o Congresso nesta semana depois de voltar ao comando da Nvidia",
+    "summary": "Huang foi readmitido como presidente-executivo a pedido do presidente Donald Trump e deve enfrentar sessões duras.",
+    "url": "https://www.cnbc.com/2026/11/30/jensen-huang-congress-hearings-nvidia-china.html",
+    "gaugeId": "macro",
+    "evidence": "reportagem",
+    "deltaSeconds": 0.4
+  },
+  {
+    "id": "9a409556b36f",
+    "date": "2026-11-30",
+    "source": "CNBC (tecnologia)",
+    "title": "Nvidia reforça controles de exportação de chips antes de Huang ir ao Congresso",
+    "summary": "A empresa vai contratar um diretor de conformidade e exigir rastreamento dos chips vendidos no exterior.",
+    "url": "https://www.cnbc.com/2026/11/30/nvidia-ai-chip-export-controls-jensen-huang.html",
+    "gaugeId": "demand",
+    "evidence": "reportagem",
+    "deltaSeconds": 0.4
+  },
+  {
+    "id": "8cefde558c18",
+    "date": "2026-11-30",
+    "source": "CNBC (tecnologia)",
+    "title": "CEO da Sakana AI diz que modelos de base estão entre os ativos que mais rápido se depreciam",
+    "summary": "David Ha afirmou que avanços em IA podem derrubar o valor de modelos já treinados.",
+    "url": "https://www.cnbc.com/2026/11/30/nvidia-sakana-ai-foundation-models-depreciate.html",
+    "gaugeId": "technology",
+    "evidence": "opiniao",
+    "deltaSeconds": 0.1
+  },
+  {
+    "id": "5ba407c4c138",
+    "date": "2026-11-29",
+    "source": "The New York Times (economia)",
+    "title": "Empresas de IA disputam escritórios em Nova York, que tem pouco espaço",
+    "summary": "O boom da IA deve levar o mercado de escritórios de Manhattan ao melhor ano desde 2000.",
+    "url": "https://www.nytimes.com/2026/11/28/business/ai-offices-nyc-perplexity.html",
+    "gaugeId": "sentiment",
+    "evidence": "reportagem",
+    "deltaSeconds": 0.4
+  },
+  {
+    "id": "73ba92bcafe8",
+    "date": "2026-11-26",
+    "source": "The New York Times (tecnologia)",
+    "title": "Nvidia suspende vendas ao Sudeste Asiático com o aperto dos EUA sobre a China",
+    "summary": "A suspensão atingiu quatro países e segue nova regra que exige licença para essas vendas.",
+    "url": "https://www.nytimes.com/2026/11/26/business/nvidia-southeast-asia-sales.html",
+    "gaugeId": "demand",
+    "evidence": "reportagem",
+    "deltaSeconds": 1.1
+  },
+  {
+    "id": "37c53964f6b5",
+    "date": "2026-11-26",
+    "source": "CNBC (mercados)",
+    "title": "Exportações de semicondutores superam as de petróleo e gás pela primeira vez em 2026",
+    "summary": "O boom da IA impulsionou a demanda por chips.",
+    "url": "https://www.cnbc.com/2026/11/26/semiconductor-chips-are-the-new-oil-heres-why.html",
+    "gaugeId": "demand",
+    "evidence": "dado",
+    "deltaSeconds": -0.6
+  },
+  {
+    "id": "092caf82715c",
+    "date": "2026-11-25",
+    "source": "CNBC (mercados)",
+    "title": "Mercados de previsão adiam a expectativa de IPO da OpenAI para mais tarde em 2027",
+    "summary": "Apostadores reduziram a chance de a OpenAI confirmar a abertura de capital antes de junho de 2027.",
+    "url": "https://www.cnbc.com/2026/11/25/openai-ipo-odds-2027-prediction-markets.html",
+    "gaugeId": "financing",
+    "evidence": "dado",
+    "deltaSeconds": 0.9
+  },
+  {
+    "id": "bbf88cb79272",
+    "date": "2026-11-23",
+    "source": "Folha de S.Paulo (tecnologia)",
+    "title": "Nvidia reconduz Jensen Huang ao cargo de CEO, e ações disparam 31%",
+    "summary": "A empresa anunciou a volta do fundador na segunda-feira (23), revertendo parte das perdas recentes.",
+    "url": "https://redir.folha.com.br/redir/online/tec/rss091/*https://c-level.folha.uol.com.br/ia/2026/11/nvidia-reconduz-jensen-huang-ao-cargo-de-ceo.shtml",
+    "gaugeId": "valuations",
+    "evidence": "dado",
+    "deltaSeconds": -1.5
+  },
+  {
+    "id": "886cb6cd15cf",
+    "date": "2026-11-21",
+    "source": "Folha de S.Paulo (tecnologia)",
+    "title": "Ações de tecnologia dos EUA desabam na pior semana desde a crise da Covid-19",
+    "summary": "As ações do setor tiveram a maior queda semanal desde que a pandemia abalou os mercados.",
+    "url": "https://redir.folha.com.br/redir/online/tec/rss091/*https://c-level.folha.uol.com.br/ia/2026/11/acoes-de-tecnologia-dos-eua-desabam-na-pior-semana-desde-a-crise-da-covid-19.shtml",
+    "gaugeId": "valuations",
+    "evidence": "dado",
+    "deltaSeconds": 3.2
+  },
+  {
+    "id": "a059d2ca6c32",
+    "date": "2026-11-20",
+    "source": "Folha de S.Paulo (tecnologia)",
+    "title": "SEC investiga a contabilidade da Nvidia em meio à crise envolvendo o ex-CEO, diz jornal",
+    "summary": "A comissão de valores dos EUA estaria examinando as práticas contábeis da empresa.",
+    "url": "https://redir.folha.com.br/redir/online/tec/rss091/*https://c-level.folha.uol.com.br/ia/2026/11/eua-investigam-contabilidade-da-nvidia-em-meio-a-crise-envolvendo-ex-ceo-diz-jornal.shtml",
+    "gaugeId": "valuations",
+    "evidence": "reportagem",
+    "deltaSeconds": 2.1
+  },
+  {
+    "id": "96625ac2ccf7",
+    "date": "2026-11-20",
+    "source": "Folha de S.Paulo (tecnologia)",
+    "title": "Trump ameaça impor taxas pesadas a empresas dos EUA que construírem data centers no exterior",
+    "summary": "O presidente afirmou que pretende taxar quem levar data centers para fora do país.",
+    "url": "https://redir.folha.com.br/redir/online/tec/rss091/*https://c-level.folha.uol.com.br/ia/2026/11/trump-ameaca-impor-taxas-pesadas-a-empresas-dos-eua-que-construirem-data-centers-no-exterior.shtml",
+    "gaugeId": "macro",
+    "evidence": "reportagem",
+    "deltaSeconds": 0.4
+  },
+  {
+    "id": "fb329336ea33",
+    "date": "2026-11-20",
+    "source": "CNBC (mercados)",
+    "title": "O mercado em alta tem um novo problema: o 'dinheiro esperto' está vendendo",
+    "summary": "Empresas estão trocando recompras de ações por emissões, aumentando a oferta de papéis; o IPO de US$ 81 bi da Anthropic é o maior exemplo.",
+    "url": "https://www.cnbc.com/2026/11/20/equity-issuance-bull-market-problem.html",
+    "gaugeId": "sentiment",
+    "evidence": "reportagem",
+    "deltaSeconds": 1
+  },
+  {
+    "id": "e505aeed238c",
+    "date": "2026-11-20",
+    "source": "Folha de S.Paulo (tecnologia)",
+    "title": "Ações da Anthropic caem 9% e se aproximam do preço do IPO",
+    "summary": "Os papéis chegaram a cair 10% e foram negociados a US$ 87,30, perto dos US$ 83 da oferta.",
+    "url": "https://redir.folha.com.br/redir/online/tec/rss091/*https://c-level.folha.uol.com.br/ia/2026/11/acoes-da-anthropic-caem-enquanto-temores-sobre-o-boom-da-ia-dominam-os-mercados.shtml",
+    "gaugeId": "valuations",
+    "evidence": "dado",
+    "deltaSeconds": 0.7
+  },
+  {
     "id": "fb635d8eceb2",
     "date": "2026-11-20",
     "source": "Financial Times (tecnologia)",
@@ -1978,16 +2220,5 @@
     "gaugeId": "demand",
     "evidence": "dado",
     "deltaSeconds": -0.6
-  },
-  {
-    "id": "29c0318af657",
-    "date": "2026-07-25",
-    "source": "Invezz",
-    "title": "Por que as ações das neoclouds ligadas à Nvidia estão despencando",
-    "summary": "CoreWeave, Nebius e IREN caíram forte com custos maiores de servidores, memória e chips e nova concorrência. A IREN está 47% abaixo do pico do ano e a CoreWeave tem 27% das ações vendidas a descoberto.",
-    "url": "https://invezz.com/news/2026/07/25/why-are-nvidia-backed-coreweave-nebius-and-iren-stocks-plunging",
-    "gaugeId": "valuations",
-    "evidence": "reportagem",
-    "deltaSeconds": 1.3
   }
 ]
